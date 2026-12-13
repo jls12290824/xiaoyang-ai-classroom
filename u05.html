@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任務 C 寫程式輔助作業｜Claude 入門到實戰｜小羊AI講堂</title>
+<meta name="description" content="合併並分析多份報名表">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1797154621">
+<link rel="icon" href="img/character/smile.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/>
+  <feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+   <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45" result="holes"/>
+   <feComposite in="SourceGraphic" in2="holes" operator="in" result="grainy"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="w"/>
+   <feDisplacementMap in="grainy" in2="w" scale="2.4"/>
+  </filter>
+</svg>
+
+<header class="board compact">
+ <div class="board-face">
+  
+<svg class="doodles" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+  <!-- 燈泡（黃） -->
+  <g stroke="#f6e08a" stroke-width="3.2" transform="translate(70 46)">
+   <path d="M30 0 C8 0 -4 22 8 40 C14 49 16 54 16 62 L44 62 C44 54 46 49 52 40 C64 22 52 0 30 0Z"/>
+   <path d="M18 70 H42 M20 78 H40"/>
+   <path d="M30 -16 V-8 M-10 10 L-3 14 M70 10 L63 14 M-14 38 H-6 M66 38 H74" />
+  </g>
+  <!-- 星星（粉紅） -->
+  <g stroke="#f4a3b8" stroke-width="3">
+   <path d="M245 52 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z"/>
+   <path d="M905 40 l5 11 12 2 -9 8 2 12 -10 -6 -11 6 3 -12 -9 -8 12 -2z"/>
+  </g>
+  <!-- 閃光（藍） -->
+  <g stroke="#9fd0f0" stroke-width="3">
+   <path d="M820 120 v26 M807 133 h26 M811 124 l18 18 M829 124 l-18 18"/>
+   <path d="M160 220 v18 M151 229 h18"/>
+   <path d="M600 30 v16 M592 38 h16"/>
+  </g>
+  <!-- 對話框寫 AI（橘） -->
+  <g stroke="#f5b46b" stroke-width="3">
+   <path d="M700 60 C700 36 790 34 792 60 C794 86 740 88 724 86 L708 102 L712 84 C704 80 700 72 700 60Z"/>
+   <path d="M728 74 l9 -24 9 24 M731 66 h12 M758 50 v24"/>
+  </g>
+  <!-- 小羊（綠） -->
+  <g stroke="#a8dba0" stroke-width="3" transform="translate(860 190)">
+   <path d="M0 20 C-6 4 10 -6 20 0 C26 -10 44 -8 46 4 C58 2 64 18 54 26 C60 38 44 46 36 40 C28 50 8 46 6 36 C-6 36 -8 24 0 20Z"/>
+   <path d="M52 14 C62 10 70 16 68 24 C66 30 58 30 54 26"/>
+   <circle cx="62" cy="19" r="1.5"/>
+   <path d="M16 44 v12 M34 44 v12"/>
+  </g>
+  <!-- 螺旋與箭頭（白） -->
+  <g stroke="#f3f1ea" stroke-width="2.6" opacity=".8">
+   <path d="M120 250 c20 -30 60 -30 80 0 s60 30 80 0" />
+   <path d="M560 250 C600 230 640 232 680 250 M668 240 l14 10 -16 6"/>
+  </g>
+  <!-- 勾勾（黃） -->
+  <path stroke="#f6e08a" stroke-width="3.4" d="M330 230 l12 14 26 -30"/>
+ </g>
+</svg>
+  <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
+  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  
+  <div class="duty"><span>授課老師</span><b>小羊</b></div>
+ </div>
+ <div class="ledge"><i class="chalk c1"></i><i class="chalk c2"></i><i class="chalk c3"></i><i class="eraser"></i></div>
+</header>
+
+<main class="video-page" data-vid="u05">
+  <section class="v-hero">
+    <div class="v-hero-text">
+      <p class="kicker"><a href="index.html#units">Claude 入門到實戰</a>・單元三</p>
+      <h1>任務 C 寫程式輔助作業</h1>
+      <p class="tagline">合併並分析多份報名表</p>
+      <p class="intro">大家好，我是小羊。今天是第三個實作任務，寫程式輔助作業。先別擔心，你不需要會寫程式。程式由 Claude 來寫，也由它來執行。</p>
+    </div>
+    <img class="xy hero-xy mirror" src="img/character/explain.png" alt="小羊" loading="lazy">
+  </section>
+  <section class="player-wrap">
+    <div class="player frame">
+      <div class="yt-box"><div id="player" data-yt="kkOqSzXoOv8"></div></div>
+    </div>
+    <aside class="chapters frame">
+      <h2>影片段落 <small>4:15</small></h2>
+      <ol><li><button class="seek" data-t="15.3"><span class="tm">0:15</span><span>任務 C 會用到的功能</span></button></li><li><button class="seek" data-t="29.2"><span class="tm">0:29</span><span>情境：十份報名表</span></button></li><li><button class="seek" data-t="54.0"><span class="tm">0:54</span><span>操作步驟</span></button></li><li><button class="seek" data-t="74.1"><span class="tm">1:14</span><span>步驟一：上傳前先去除個資</span></button></li><li><button class="seek" data-t="87.3"><span class="tm">1:27</span><span>步驟二：先描述差異</span></button></li><li><button class="seek" data-t="102.1"><span class="tm">1:42</span><span>參考提示詞</span></button></li><li><button class="seek" data-t="118.0"><span class="tm">1:58</span><span>四件要做的事</span></button></li><li><button class="seek" data-t="139.5"><span class="tm">2:20</span><span>為什麼用電話＋課程去重複</span></button></li><li><button class="seek" data-t="155.3"><span class="tm">2:35</span><span>步驟三：檢查筆數</span></button></li><li><button class="seek" data-t="177.1"><span class="tm">2:57</span><span>步驟四：做成儀表板</span></button></li><li><button class="seek" data-t="188.9"><span class="tm">3:09</span><span>步驟五：每月自動化</span></button></li><li><button class="seek" data-t="202.2"><span class="tm">3:22</span><span>產出與檢核</span></button></li><li><button class="seek" data-t="219.0"><span class="tm">3:39</span><span>延伸：批次產生結業證書</span></button></li><li><button class="seek" data-t="231.1"><span class="tm">3:51</span><span>小結</span></button></li></ol>
+    </aside>
+  </section>
+  <h2 class="doc-title"><span>文字講義</span></h2>
+  <p class="doc-note">影片的每一段都整理在下面。點「▶」可以直接跳到影片的那一段。</p>
+  <div class="doc"><section class="lesson" id="s02" data-t="15.3"><div class="lesson-head"><h3>任務 C 會用到的功能</h3><button class="seek" data-t="15.3">▶ 0:15</button></div><div class="cards n3"><div class="card hl"><h4>程式執行</h4><ul><li>自己寫、自己跑</li></ul></div><div class="card"><h4>檔案分析</h4><ul><li>讀懂每份 Excel</li></ul></div><div class="card"><h4>數據儀表板</h4><ul><li>統計變成圖表</li></ul></div></div><p class="say">任務 C 會用到三個功能。程式執行，讓 Claude 自己寫程式、自己跑。檔案分析，讓它讀懂每一份 Excel。數據儀表板，把統計結果變成圖表。</p></section><section class="lesson" id="s03" data-t="29.2"><div class="lesson-head"><h3>情境：十份報名表</h3><button class="seek" data-t="29.2">▶ 0:29</button></div><div class="cards n2"><div class="card"><h4>手上的資料</h4><ul><li>十個地區</li><li>各交一份報名 Excel</li><li>格式略有不同</li></ul></div><div class="card hl"><h4>要做的事</h4><ul><li>合併</li><li>去除重複</li><li>統計各課程人數</li></ul></div></div><p class="say">先看情境。十個地區，各交了一份報名 Excel，但是格式略有不同。你要把它們合併起來，去除重複，再統計各課程的人數。如果手動複製貼上，要花多少時間？</p></section><section class="keypoint" data-t="44.6"><div class="note"><p class="big">不會寫程式也能用</p><p class="cap">說清楚要的結果，程式交給 Claude</p><p class="say">這個任務的重點是，不會寫程式也能用。你只要說清楚，你要的結果是什麼。寫程式和執行，都交給 Claude。</p><button class="seek" data-t="44.6">▶ 從 0:45 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s05" data-t="54.0"><div class="lesson-head"><h3>操作步驟</h3><button class="seek" data-t="54.0">▶ 0:54</button></div><ol class="steps"><li><span class="n">1</span><span>一次上傳十份 Excel</span></li><li><span class="n">2</span><span>說明結果，先請它描述差異</span></li><li><span class="n">3</span><span>檢查筆數與重複說明</span></li><li><span class="n">4</span><span>做成數據儀表板</span></li><li><span class="n">5</span><span>每月都做：寫成 GAS</span></li></ol><p class="say">操作一共有五個步驟。第一，一次上傳十份 Excel。第二，說明你要的結果，並且請 Claude 先描述各檔的差異。第三，檢查合併後的筆數和重複筆數。第四，把統計結果做成數據儀表板。第五，如果每個月都要做，就請它寫成自動執行的程式。</p></section><section class="lesson" id="s06" data-t="74.1"><div class="lesson-head"><h3>步驟一：上傳前先去除個資</h3><button class="seek" data-t="74.1">▶ 1:14</button></div><ul class="bullets"><li>一次上傳十份</li><li>先去除個資</li><li>或使用範例檔</li></ul><div class="cards n1"><div class="card hl"><h4>要去除的個資</h4><ul><li>學員姓名</li><li>電話</li><li>身分證號</li></ul></div></div><p class="say">第一步，一次上傳十份 Excel。上傳之前，請先去除個資，或是使用範例檔。學員的姓名、電話、身分證號，都不要直接上傳。這是使用守則的第一條。</p></section><section class="lesson" id="s07" data-t="87.3"><div class="lesson-head"><h3>步驟二：先描述差異</h3><button class="seek" data-t="87.3">▶ 1:27</button></div><ul class="bullets"><li>不要直接開始合併</li><li>先看它的理解對不對</li><li>確認後再處理</li></ul><div class="prompt"><div class="prompt-head"><span>先問這一句</span><button class="copy" type="button">複製</button></div><pre>先列出各檔欄位差異，
+告訴我你打算怎麼統一。</pre></div><p class="say">第二步，說明你要的結果。但是請它先描述各檔的差異，再開始處理。因為十份檔案的欄位名稱不完全一致。先看看它的理解對不對，確認之後再合併，就不容易出錯。</p></section><section class="lesson" id="s08" data-t="102.1"><div class="lesson-head"><h3>參考提示詞</h3><button class="seek" data-t="102.1">▶ 1:42</button></div><div class="prompt"><div class="prompt-head"><span>參考提示詞</span><button class="copy" type="button">複製</button></div><pre>這是 10 個地區的報名表，欄位名稱不完全一致。請：
+1) 先列出各檔欄位差異，統一成：姓名、電話、課程、地區、報名日期
+2) 依「電話＋課程」去除重複，告訴我刪了幾筆
+3) 統計各課程、各地區的報名人數
+4) 產出合併後的 Excel 和一個統計儀表板</pre></div><p class="say">這是任務 C 的參考提示詞。開頭先說明，這是十個地區的報名表，欄位名稱不完全一致。接著，用編號列出四件要做的事。編號清楚，Claude 就會照順序一件一件完成。</p></section><section class="lesson" id="s09" data-t="118.0"><div class="lesson-head"><h3>四件要做的事</h3><button class="seek" data-t="118.0">▶ 1:58</button></div><div class="cards n4"><div class="card"><h4>統一欄位</h4><ul><li>姓名、電話、課程</li><li>地區、報名日期</li></ul></div><div class="card hl"><h4>去除重複</h4><ul><li>電話＋課程</li><li>說出刪了幾筆</li></ul></div><div class="card"><h4>統計人數</h4><ul><li>各課程</li><li>各地區</li></ul></div><div class="card"><h4>產出</h4><ul><li>合併後 Excel</li><li>統計儀表板</li></ul></div></div><p class="say">我們逐一看這四件事。第一，統一成五個欄位：姓名、電話、課程、地區和報名日期。第二，依照電話加課程去除重複，並且告訴你刪了幾筆。第三，統計各課程和各地區的報名人數。第四，產出合併後的 Excel，和一個統計儀表板。</p></section><section class="lesson" id="s10" data-t="139.5"><div class="lesson-head"><h3>為什麼用電話＋課程去重複</h3><button class="seek" data-t="139.5">▶ 2:20</button></div><div class="cards n2"><div class="card"><h4>同一個人</h4><ul><li>同一門課報兩次</li><li>算一筆</li></ul></div><div class="card hl"><h4>同一個人</h4><ul><li>報了兩門不同的課</li><li>算兩筆</li></ul></div></div><p class="say">為什麼要用電話加課程，來判斷重複？因為同一個人，同一門課報了兩次，應該只算一筆。但是同一個人，報了兩門不同的課，就是兩筆不同的報名。判斷規則寫清楚，統計的數字才會正確。</p></section><section class="lesson" id="s11" data-t="155.3"><div class="lesson-head"><h3>步驟三：檢查筆數</h3><button class="seek" data-t="155.3">▶ 2:35</button></div><div class="prompt"><div class="prompt-head"><span>檢核公式</span><button class="copy" type="button">複製</button></div><pre>合併筆數 ＝ 各檔筆數加總 － 重複筆數</pre></div><p class="say">第三步，檢查合併後的筆數。有一個簡單的公式。合併筆數，應該等於各檔筆數的加總，減掉重複筆數。如果數字對不起來，就請 Claude 說明差在哪裡。</p></section><section class="keypoint" data-t="169.6"><div class="note"><p class="big">數字要對得起來</p><p class="cap">能說明哪些筆被判定為重複</p><p class="say">程式跑得很快，但數字一定要對得起來。你也要能說明，哪些筆資料被判定為重複。</p><button class="seek" data-t="169.6">▶ 從 2:50 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s13" data-t="177.1"><div class="lesson-head"><h3>步驟四：做成儀表板</h3><button class="seek" data-t="177.1">▶ 2:57</button></div><ul class="bullets"><li>各課程報名人數</li><li>各地區報名人數</li><li>一眼看出差異</li></ul><ol class="steps"><li><span class="n">1</span><span>合併後的乾淨資料</span></li><li><span class="n">2</span><span>統計各課程、各地區</span></li><li><span class="n">3</span><span>做成數據儀表板</span></li></ol><p class="say">第四步，請 Claude 把統計結果，做成數據儀表板。各課程和各地區的報名人數，變成圖表之後，一眼就能看出差異。</p></section><section class="lesson" id="s14" data-t="188.9"><div class="lesson-head"><h3>步驟五：每月自動化</h3><button class="seek" data-t="188.9">▶ 3:09</button></div><ol class="steps"><li><span class="n">1</span><span>請 Claude 寫成 Google Apps Script</span></li><li><span class="n">2</span><span>放進 Google 試算表</span></li><li><span class="n">3</span><span>每月自動執行</span></li></ol><p class="say">第五步是進階做法。如果這件事每個月都要做，就請 Claude 把處理步驟，寫成 Google Apps Script。簡稱 GAS。把它放進 Google 試算表，之後就能自動執行。</p></section><section class="lesson" id="s15" data-t="202.2"><div class="lesson-head"><h3>產出與檢核</h3><button class="seek" data-t="202.2">▶ 3:22</button></div><div class="cards n2"><div class="card"><h4>產出</h4><ul><li>合併後的 Excel</li><li>統計儀表板</li><li>進階：一支 GAS 程式</li></ul></div><div class="card hl"><h4>檢核</h4><ul><li>筆數加總減重複</li><li>能說明哪些筆重複</li></ul></div></div><p class="say">完成後的產出，是合併後的 Excel 和統計儀表板。進階的話，還會有一支 GAS 程式。檢核看兩件事。合併筆數，等於各檔筆數加總減掉重複。而且你能說明，哪些筆被判定為重複。</p></section><section class="lesson" id="s16" data-t="219.0"><div class="lesson-head"><h3>延伸：批次產生結業證書</h3><button class="seek" data-t="219.0">▶ 3:39</button></div><ul class="bullets"><li>一份證書範本</li><li>一份學員名單</li><li>自動產生五十張 PDF</li></ul><ol class="steps"><li><span class="n">1</span><span>準備證書範本</span></li><li><span class="n">2</span><span>準備學員名單</span></li><li><span class="n">3</span><span>請 Claude 寫小程式</span></li><li><span class="n">4</span><span>產生五十張結業證書 PDF</span></li></ol><p class="say">學會之後，可以延伸到其他工作。例如，寫一支小程式，依照範本，自動產生五十張結業證書的 PDF。以前要一張一張改名字，現在交給程式就好。</p></section><section class="lesson" id="s17" data-t="231.1"><div class="lesson-head"><h3>小結</h3><button class="seek" data-t="231.1">▶ 3:51</button></div><ol class="steps"><li><span class="n">1</span><span>上傳前先去除個資</span></li><li><span class="n">2</span><span>先描述差異，再處理</span></li><li><span class="n">3</span><span>規則寫清楚：電話＋課程</span></li><li><span class="n">4</span><span>數字要對得起來</span></li></ol><p class="say">我們來做個小結。上傳前，先去除個資。請 Claude 先描述差異，確認後再處理。去重複的規則，要寫清楚。最後，數字一定要對得起來。下一個任務，我們要用 HTML 網頁，取代傳統的簡報。我們下次見！</p></section></div>
+  <nav class="pager"><a class="prev" href="u04.html">← 任務 B 開瀏覽器代執行重複作業</a><a class="next" href="u06.html">任務 D 用 HTML 取代簡報 →</a></nav>
+</main>
+<footer class="site-foot">
+  <img class="logo" src="img/logo.png" alt="聯成電腦">
+  <p class="slogan">聯成電腦 讓你價值連城</p>
+  <p class="note">影片配音由 AI 語音生成・介面圖為示意圖</p>
+  <p class="note">© 2026 小羊AI講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
+  <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
+</footer>
+<script src="js/app.js?v=1797154685"></script>
+</body>
+</html>

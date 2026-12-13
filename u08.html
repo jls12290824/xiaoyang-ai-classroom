@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任務 F 把重複流程做成技能｜Claude 入門到實戰｜小羊AI講堂</title>
+<meta name="description" content="把重複流程，變成一句話就能啟動">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1797154621">
+<link rel="icon" href="img/character/smile.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/>
+  <feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+   <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45" result="holes"/>
+   <feComposite in="SourceGraphic" in2="holes" operator="in" result="grainy"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="w"/>
+   <feDisplacementMap in="grainy" in2="w" scale="2.4"/>
+  </filter>
+</svg>
+
+<header class="board compact">
+ <div class="board-face">
+  
+<svg class="doodles" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+  <!-- 燈泡（黃） -->
+  <g stroke="#f6e08a" stroke-width="3.2" transform="translate(70 46)">
+   <path d="M30 0 C8 0 -4 22 8 40 C14 49 16 54 16 62 L44 62 C44 54 46 49 52 40 C64 22 52 0 30 0Z"/>
+   <path d="M18 70 H42 M20 78 H40"/>
+   <path d="M30 -16 V-8 M-10 10 L-3 14 M70 10 L63 14 M-14 38 H-6 M66 38 H74" />
+  </g>
+  <!-- 星星（粉紅） -->
+  <g stroke="#f4a3b8" stroke-width="3">
+   <path d="M245 52 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z"/>
+   <path d="M905 40 l5 11 12 2 -9 8 2 12 -10 -6 -11 6 3 -12 -9 -8 12 -2z"/>
+  </g>
+  <!-- 閃光（藍） -->
+  <g stroke="#9fd0f0" stroke-width="3">
+   <path d="M820 120 v26 M807 133 h26 M811 124 l18 18 M829 124 l-18 18"/>
+   <path d="M160 220 v18 M151 229 h18"/>
+   <path d="M600 30 v16 M592 38 h16"/>
+  </g>
+  <!-- 對話框寫 AI（橘） -->
+  <g stroke="#f5b46b" stroke-width="3">
+   <path d="M700 60 C700 36 790 34 792 60 C794 86 740 88 724 86 L708 102 L712 84 C704 80 700 72 700 60Z"/>
+   <path d="M728 74 l9 -24 9 24 M731 66 h12 M758 50 v24"/>
+  </g>
+  <!-- 小羊（綠） -->
+  <g stroke="#a8dba0" stroke-width="3" transform="translate(860 190)">
+   <path d="M0 20 C-6 4 10 -6 20 0 C26 -10 44 -8 46 4 C58 2 64 18 54 26 C60 38 44 46 36 40 C28 50 8 46 6 36 C-6 36 -8 24 0 20Z"/>
+   <path d="M52 14 C62 10 70 16 68 24 C66 30 58 30 54 26"/>
+   <circle cx="62" cy="19" r="1.5"/>
+   <path d="M16 44 v12 M34 44 v12"/>
+  </g>
+  <!-- 螺旋與箭頭（白） -->
+  <g stroke="#f3f1ea" stroke-width="2.6" opacity=".8">
+   <path d="M120 250 c20 -30 60 -30 80 0 s60 30 80 0" />
+   <path d="M560 250 C600 230 640 232 680 250 M668 240 l14 10 -16 6"/>
+  </g>
+  <!-- 勾勾（黃） -->
+  <path stroke="#f6e08a" stroke-width="3.4" d="M330 230 l12 14 26 -30"/>
+ </g>
+</svg>
+  <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
+  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  
+  <div class="duty"><span>授課老師</span><b>小羊</b></div>
+ </div>
+ <div class="ledge"><i class="chalk c1"></i><i class="chalk c2"></i><i class="chalk c3"></i><i class="eraser"></i></div>
+</header>
+
+<main class="video-page" data-vid="u08">
+  <section class="v-hero">
+    <div class="v-hero-text">
+      <p class="kicker"><a href="index.html#units">Claude 入門到實戰</a>・單元三</p>
+      <h1>任務 F 把重複流程做成技能</h1>
+      <p class="tagline">把重複流程，變成一句話就能啟動</p>
+      <p class="intro">大家好，我是小羊。今天是最後一個實作任務。我們要把一個重複的流程，做成技能。做好之後，一句話就能啟動。</p>
+    </div>
+    <img class="xy hero-xy mirror" src="img/character/explain.png" alt="小羊" loading="lazy">
+  </section>
+  <section class="player-wrap">
+    <div class="player frame">
+      <div class="yt-box"><div id="player" data-yt="O8EI5dC0z8I"></div></div>
+    </div>
+    <aside class="chapters frame">
+      <h2>影片段落 <small>3:15</small></h2>
+      <ol><li><button class="seek" data-t="12.8"><span class="tm">0:13</span><span>任務 F 會用到的功能</span></button></li><li><button class="seek" data-t="23.7"><span class="tm">0:24</span><span>情境：每週重新說明格式</span></button></li><li><button class="seek" data-t="42.3"><span class="tm">0:42</span><span>目標</span></button></li><li><button class="seek" data-t="50.7"><span class="tm">0:51</span><span>操作步驟</span></button></li><li><button class="seek" data-t="68.5"><span class="tm">1:09</span><span>步驟一：選一個流程</span></button></li><li><button class="seek" data-t="79.2"><span class="tm">1:19</span><span>步驟二：說明三件事</span></button></li><li><button class="seek" data-t="94.2"><span class="tm">1:34</span><span>參考提示詞</span></button></li><li><button class="seek" data-t="117.7"><span class="tm">1:58</span><span>步驟三：檢查審閱卡片</span></button></li><li><button class="seek" data-t="129.7"><span class="tm">2:10</span><span>步驟四：開新對話測試</span></button></li><li><button class="seek" data-t="141.8"><span class="tm">2:22</span><span>產出與檢核</span></button></li><li><button class="seek" data-t="152.4"><span class="tm">2:32</span><span>技能和專案的分工</span></button></li><li><button class="seek" data-t="167.4"><span class="tm">2:47</span><span>小結</span></button></li></ol>
+    </aside>
+  </section>
+  <h2 class="doc-title"><span>文字講義</span></h2>
+  <p class="doc-note">影片的每一段都整理在下面。點「▶」可以直接跳到影片的那一段。</p>
+  <div class="doc"><section class="lesson" id="s02" data-t="12.8"><div class="lesson-head"><h3>任務 F 會用到的功能</h3><button class="seek" data-t="12.8">▶ 0:13</button></div><div class="cards n2"><div class="card hl"><h4>技能</h4><ul><li>把固定做法打包</li><li>可重複使用</li></ul></div><div class="card"><h4>專案</h4><ul><li>存放常用資料</li><li>與固定指令</li></ul></div></div><p class="say">任務 F 會用到兩個功能。主角是技能，它把固定的做法打包，可以重複使用。另一個是專案，用來存放常用的資料和固定指令。</p></section><section class="lesson" id="s03" data-t="23.7"><div class="lesson-head"><h3>情境：每週重新說明格式</h3><button class="seek" data-t="23.7">▶ 0:24</button></div><div class="cards n2"><div class="card"><h4>每週</h4><ul><li>用同樣的方式寫週報</li></ul></div><div class="card hl"><h4>每次</h4><ul><li>都要重新說明格式</li></ul></div></div><p class="say">先看情境。每週，你都用同樣的方式寫週報。但是每一次，都要重新跟 Claude 說明一次格式。同樣的話一直重複說，是不是有點浪費時間？</p></section><section class="keypoint" data-t="35.9"><div class="note"><p class="big">做過兩次，就做成技能</p><p class="cap">固定流程打包起來，一句話啟動</p><p class="say">判斷的方法很簡單。一個流程，只要做過兩次以上，就值得做成技能。</p><button class="seek" data-t="35.9">▶ 從 0:36 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s05" data-t="42.3"><div class="lesson-head"><h3>目標</h3><button class="seek" data-t="42.3">▶ 0:42</button></div><ol class="steps"><li><span class="n">1</span><span>把自己的固定流程</span></li><li><span class="n">2</span><span>寫成一個技能</span></li><li><span class="n">3</span><span>之後一句話就能啟動</span></li></ol><p class="say">這個任務的目標，是把你自己的固定流程，寫成一個技能。之後只要一句話，就能啟動整個流程。</p></section><section class="lesson" id="s06" data-t="50.7"><div class="lesson-head"><h3>操作步驟</h3><button class="seek" data-t="50.7">▶ 0:51</button></div><ol class="steps"><li><span class="n">1</span><span>選一個做過兩次以上的流程</span></li><li><span class="n">2</span><span>請 Claude 做成技能</span></li><li><span class="n">3</span><span>在審閱卡片上檢查並儲存</span></li><li><span class="n">4</span><span>開新對話測試</span></li></ol><p class="say">操作分成四個步驟。第一，選一個做過兩次以上的流程。第二，請 Claude 把它做成技能。第三，在審閱卡片上檢查內容，然後儲存。第四，開一個新的對話，測試技能能不能正確啟動。</p></section><section class="lesson" id="s07" data-t="68.5"><div class="lesson-head"><h3>步驟一：選一個流程</h3><button class="seek" data-t="68.5">▶ 1:09</button></div><div class="cards n4"><div class="card"><h4>任務 A</h4><ul><li>新聞摘要</li></ul></div><div class="card"><h4>任務 B</h4><ul><li>競品蒐集</li></ul></div><div class="card"><h4>任務 C</h4><ul><li>報名表合併</li></ul></div><div class="card hl"><h4>任務 E</h4><ul><li>會議紀錄</li></ul></div></div><p class="say">第一步，選一個你做過兩次以上的流程。最簡單的方法，是從前面的任務 A 到 E 裡面挑一個。例如，任務 E 的會議紀錄。</p></section><section class="lesson" id="s08" data-t="79.2"><div class="lesson-head"><h3>步驟二：說明三件事</h3><button class="seek" data-t="79.2">▶ 1:19</button></div><div class="cards n3"><div class="card"><h4>輸入資料</h4><ul><li>會議逐字稿</li></ul></div><div class="card"><h4>處理步驟</h4><ul><li>依議題整理</li><li>分已決議、待討論</li></ul></div><div class="card hl"><h4>輸出格式</h4><ul><li>紀錄加待辦表</li></ul></div></div><p class="say">第二步，對 Claude 說，把我們剛剛的流程做成一個技能。同時說明三件事。第一，輸入的資料是什麼。第二，處理的步驟有哪些。第三，輸出的格式長什麼樣子。</p></section><section class="lesson" id="s09" data-t="94.2"><div class="lesson-head"><h3>參考提示詞</h3><button class="seek" data-t="94.2">▶ 1:34</button></div><div class="prompt"><div class="prompt-head"><span>參考提示詞</span><button class="copy" type="button">複製</button></div><pre>請把我們剛剛整理會議紀錄的做法做成一個技能：
+輸入是會議逐字稿；輸出是依議題整理、分已決議和待討論的紀錄，加上待辦表；
+格式與剛剛的成品一致。</pre></div><p class="say">這是任務 F 的參考提示詞。它請 Claude 把剛剛整理會議紀錄的做法，做成一個技能。輸入，是會議逐字稿。輸出，是依議題整理、分已決議和待討論的紀錄，加上待辦表。</p></section><section class="keypoint" data-t="110.0"><div class="note"><p class="big">格式與成品一致</p><p class="cap">用做好的成品當標準</p><p class="say">提示詞的最後一句，是格式與剛剛的成品一致。你已經做好一份滿意的成品，就拿它當標準。</p><button class="seek" data-t="110.0">▶ 從 1:50 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s11" data-t="117.7"><div class="lesson-head"><h3>步驟三：檢查審閱卡片</h3><button class="seek" data-t="117.7">▶ 1:58</button></div><ul class="bullets"><li>看技能的內容</li><li>確認輸入、步驟、輸出</li><li>沒問題再儲存</li></ul><ol class="steps"><li><span class="n">1</span><span>Claude 產生審閱卡片</span></li><li><span class="n">2</span><span>你檢查內容</span></li><li><span class="n">3</span><span>儲存技能</span></li></ol><p class="say">第三步，Claude 會產生一張審閱卡片。在卡片上檢查技能的內容。確認輸入、處理步驟和輸出格式都正確，再按下儲存。</p></section><section class="lesson" id="s12" data-t="129.7"><div class="lesson-head"><h3>步驟四：開新對話測試</h3><button class="seek" data-t="129.7">▶ 2:10</button></div><ul class="bullets"><li>新對話裡只給資料</li><li>用一句話啟動</li><li>看產出是否相同</li></ul><ol class="steps"><li><span class="n">1</span><span>開一個新對話</span></li><li><span class="n">2</span><span>貼上另一份逐字稿</span></li><li><span class="n">3</span><span>一句話啟動技能</span></li><li><span class="n">4</span><span>比對格式是否一致</span></li></ol><p class="say">第四步，開一個新的對話來測試。這次不要再說明格式，只給資料，用一句話啟動技能。如果產出的格式，和剛剛的成品一樣，就代表技能做成功了。</p></section><section class="lesson" id="s13" data-t="141.8"><div class="lesson-head"><h3>產出與檢核</h3><button class="seek" data-t="141.8">▶ 2:22</button></div><div class="cards n2"><div class="card"><h4>產出</h4><ul><li>一個個人技能</li></ul></div><div class="card hl"><h4>檢核</h4><ul><li>新對話只給資料</li><li>就能產出相同格式</li></ul></div></div><p class="say">完成後的產出，是一個屬於你自己的技能。檢核的標準只有一個。在新的對話裡，只給資料，就能產出相同格式的成果。</p></section><section class="lesson" id="s14" data-t="152.4"><div class="lesson-head"><h3>技能和專案的分工</h3><button class="seek" data-t="152.4">▶ 2:32</button></div><div class="cards n2"><div class="card hl"><h4>技能</h4><ul><li>固定的做法</li><li>一句話啟動流程</li></ul></div><div class="card"><h4>專案</h4><ul><li>常用資料、固定指令</li><li>同主題對話都能引用</li></ul></div></div><p class="say">最後，比較一下技能和專案。技能打包的是固定的做法，一句話就能啟動流程。專案存放的是常用資料和固定指令，同一個主題的對話都能引用。兩個可以搭配使用。</p></section><section class="lesson" id="s15" data-t="167.4"><div class="lesson-head"><h3>小結</h3><button class="seek" data-t="167.4">▶ 2:47</button></div><ol class="steps"><li><span class="n">1</span><span>做過兩次以上，就做成技能</span></li><li><span class="n">2</span><span>說明輸入、步驟、輸出</span></li><li><span class="n">3</span><span>審閱卡片檢查後儲存</span></li><li><span class="n">4</span><span>新對話只給資料測試</span></li></ol><p class="say">我們來做個小結。一個流程做過兩次以上，就做成技能。說明輸入、處理步驟和輸出格式。在審閱卡片上檢查後儲存。最後開新對話，只給資料來測試。下一支影片，我們要把學過的功能組合起來，設計你自己的工作流。我們下次見！</p></section></div>
+  <nav class="pager"><a class="prev" href="u07.html">← 任務 E 從會議錄音到紀錄與待辦</a><a class="next" href="u09.html">單元四 設計你的工作流 →</a></nav>
+</main>
+<footer class="site-foot">
+  <img class="logo" src="img/logo.png" alt="聯成電腦">
+  <p class="slogan">聯成電腦 讓你價值連城</p>
+  <p class="note">影片配音由 AI 語音生成・介面圖為示意圖</p>
+  <p class="note">© 2026 小羊AI講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
+  <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
+</footer>
+<script src="js/app.js?v=1797154685"></script>
+</body>
+</html>

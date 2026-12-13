@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小羊AI講堂｜Claude 入門到實戰</title>
+<meta name="description" content="小羊AI講堂：Claude 入門到實戰影片課程與文字講義">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1797154621">
+<link rel="icon" href="img/character/smile.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/>
+  <feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+   <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45" result="holes"/>
+   <feComposite in="SourceGraphic" in2="holes" operator="in" result="grainy"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="w"/>
+   <feDisplacementMap in="grainy" in2="w" scale="2.4"/>
+  </filter>
+</svg>
+
+<header class="board">
+ <div class="board-face">
+  
+<svg class="doodles" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+  <!-- 燈泡（黃） -->
+  <g stroke="#f6e08a" stroke-width="3.2" transform="translate(70 46)">
+   <path d="M30 0 C8 0 -4 22 8 40 C14 49 16 54 16 62 L44 62 C44 54 46 49 52 40 C64 22 52 0 30 0Z"/>
+   <path d="M18 70 H42 M20 78 H40"/>
+   <path d="M30 -16 V-8 M-10 10 L-3 14 M70 10 L63 14 M-14 38 H-6 M66 38 H74" />
+  </g>
+  <!-- 星星（粉紅） -->
+  <g stroke="#f4a3b8" stroke-width="3">
+   <path d="M245 52 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z"/>
+   <path d="M905 40 l5 11 12 2 -9 8 2 12 -10 -6 -11 6 3 -12 -9 -8 12 -2z"/>
+  </g>
+  <!-- 閃光（藍） -->
+  <g stroke="#9fd0f0" stroke-width="3">
+   <path d="M820 120 v26 M807 133 h26 M811 124 l18 18 M829 124 l-18 18"/>
+   <path d="M160 220 v18 M151 229 h18"/>
+   <path d="M600 30 v16 M592 38 h16"/>
+  </g>
+  <!-- 對話框寫 AI（橘） -->
+  <g stroke="#f5b46b" stroke-width="3">
+   <path d="M700 60 C700 36 790 34 792 60 C794 86 740 88 724 86 L708 102 L712 84 C704 80 700 72 700 60Z"/>
+   <path d="M728 74 l9 -24 9 24 M731 66 h12 M758 50 v24"/>
+  </g>
+  <!-- 小羊（綠） -->
+  <g stroke="#a8dba0" stroke-width="3" transform="translate(860 190)">
+   <path d="M0 20 C-6 4 10 -6 20 0 C26 -10 44 -8 46 4 C58 2 64 18 54 26 C60 38 44 46 36 40 C28 50 8 46 6 36 C-6 36 -8 24 0 20Z"/>
+   <path d="M52 14 C62 10 70 16 68 24 C66 30 58 30 54 26"/>
+   <circle cx="62" cy="19" r="1.5"/>
+   <path d="M16 44 v12 M34 44 v12"/>
+  </g>
+  <!-- 螺旋與箭頭（白） -->
+  <g stroke="#f3f1ea" stroke-width="2.6" opacity=".8">
+   <path d="M120 250 c20 -30 60 -30 80 0 s60 30 80 0" />
+   <path d="M560 250 C600 230 640 232 680 250 M668 240 l14 10 -16 6"/>
+  </g>
+  <!-- 勾勾（黃） -->
+  <path stroke="#f6e08a" stroke-width="3.4" d="M330 230 l12 14 26 -30"/>
+ </g>
+</svg>
+  <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
+  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  <p class="chalk-sub">今日課程：Claude 入門到實戰</p>
+  <div class="duty"><span>授課老師</span><b>小羊</b></div>
+ </div>
+ <div class="ledge"><i class="chalk c1"></i><i class="chalk c2"></i><i class="chalk c3"></i><i class="eraser"></i></div>
+</header>
+
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">小羊AI講堂・第一門課</p>
+      <h1>Claude 入門到實戰</h1>
+      <p class="lead">從看懂介面、認識功能，到動手做六個實作任務，最後把你自己的重複工作設計成工作流。</p>
+      <p class="meta"><span>11 支影片</span><span>總長約 53 分鐘</span><span>每支都有文字講義</span></p>
+      <a class="btn" href="u01.html">▶ 從單元一開始</a>
+    </div>
+    <div class="hero-art">
+      <div class="bubble">大家好，我是小羊！<br>一起把 Claude 用進工作裡。</div>
+      <img class="xy hero-xy" src="img/character/wave.png" alt="小羊" loading="lazy">
+    </div>
+  </section>
+  <section class="goals">
+    <h2 class="doc-title"><span>學完你會做到</span></h2>
+    <div class="cards n4"><div class="card"><h4>選對功能</h4><ul><li>說出介面各區用途</li><li>依任務挑功能</li></ul></div><div class="card"><h4>產出成品</h4><ul><li>文件、表格</li><li>網頁、簡報</li></ul></div><div class="card"><h4>讓它動手</h4><ul><li>排程自動化</li><li>開瀏覽器、寫程式</li></ul></div><div class="card hl"><h4>建工作流</h4><ul><li>自己的重複工作</li><li>反覆使用</li></ul></div></div>
+  </section>
+  <section id="units" class="units">
+    <h2 class="doc-title"><span>課程單元</span></h2>
+    <section class="unit unit-1 left"><div class="unit-head"><span class="unit-tag">單元一</span><h3>認識介面</h3><p>先看懂 Claude 的畫面，每個按鈕在哪、什麼時候用。</p></div><div class="vgrid"><a class="vcard wide" href="u01.html"><div class="thumb"><img loading="lazy" src="img/thumb/u01.jpg" alt=""><span class="dur">7:12</span><span class="play">▶</span></div><div class="vtext"><h4>單元一 認識介面</h4><p>每個按鈕在哪、什麼時候用</p><ul class="topics"><li>課程怎麼安排</li><li>上完課，你會做到這四件事</li><li>先看幾個示範案例</li><li>Claude 的畫面：三大塊</li><li>對話輸入框</li><li>模型選擇</li><li>＋ 工具選單</li></ul></div><span class="seen-mark">已看過</span></a></div><img class="xy unit-xy" src="img/character/explain.png" alt="小羊" loading="lazy"></section><section class="unit unit-2 right"><div class="unit-head"><span class="unit-tag">單元二</span><h3>功能地圖與實例</h3><p>五層功能，每一層都配一個工作實例。</p></div><div class="vgrid"><a class="vcard wide" href="u02.html"><div class="thumb"><img loading="lazy" src="img/thumb/u02.jpg" alt=""><span class="dur">7:14</span><span class="play">▶</span></div><div class="vtext"><h4>單元二 功能地圖與實例</h4><p>五層功能，每個都有工作實例</p><ul class="topics"><li>功能地圖：五層</li><li>第一層：問與想（上）</li><li>第一層：問與想（下）</li><li>第二層：做出成品（文件類）</li><li>第二層：做出成品（視覺類）</li><li>第二層：做出成品（互動類）</li><li>第三層：接上工具（連接器）</li></ul></div><span class="seen-mark">已看過</span></a></div><img class="xy unit-xy mirror" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="unit unit-3 left"><div class="unit-head"><span class="unit-tag">單元三</span><h3>六個實作任務</h3><p>排程、瀏覽器、寫程式、網頁報告、會議紀錄、技能，一次做一個。</p></div><div class="vgrid"><a class="vcard" href="u03.html"><div class="thumb"><img loading="lazy" src="img/thumb/u03.jpg" alt=""><span class="dur">5:12</span><span class="play">▶</span></div><div class="vtext"><h4>任務 A 設定自動化排程</h4><p>每週一自動產出產業新聞摘要</p></div><span class="seen-mark">已看過</span></a><a class="vcard" href="u04.html"><div class="thumb"><img loading="lazy" src="img/thumb/u04.jpg" alt=""><span class="dur">4:11</span><span class="play">▶</span></div><div class="vtext"><h4>任務 B 開瀏覽器代執行重複作業</h4><p>批次蒐集競品課程資訊</p></div><span class="seen-mark">已看過</span></a><a class="vcard" href="u05.html"><div class="thumb"><img loading="lazy" src="img/thumb/u05.jpg" alt=""><span class="dur">4:15</span><span class="play">▶</span></div><div class="vtext"><h4>任務 C 寫程式輔助作業</h4><p>合併並分析多份報名表</p></div><span class="seen-mark">已看過</span></a><a class="vcard" href="u06.html"><div class="thumb"><img loading="lazy" src="img/thumb/u06.jpg" alt=""><span class="dur">4:07</span><span class="play">▶</span></div><div class="vtext"><h4>任務 D 用 HTML 取代簡報</h4><p>做一個可分享的互動式報告頁</p></div><span class="seen-mark">已看過</span></a><a class="vcard" href="u07.html"><div class="thumb"><img loading="lazy" src="img/thumb/u07.jpg" alt=""><span class="dur">3:25</span><span class="play">▶</span></div><div class="vtext"><h4>任務 E 從會議錄音到紀錄與待辦</h4><p>從會議錄音到紀錄與待辦</p></div><span class="seen-mark">已看過</span></a><a class="vcard" href="u08.html"><div class="thumb"><img loading="lazy" src="img/thumb/u08.jpg" alt=""><span class="dur">3:15</span><span class="play">▶</span></div><div class="vtext"><h4>任務 F 把重複流程做成技能</h4><p>把重複流程，變成一句話就能啟動</p></div><span class="seen-mark">已看過</span></a></div><img class="xy unit-xy" src="img/character/typing.png" alt="小羊" loading="lazy"></section><section class="unit unit-4 right"><div class="unit-head"><span class="unit-tag">單元四</span><h3>設計你的工作流</h3><p>把自己的一項重複工作，設計成可以反覆使用的工作流。</p></div><div class="vgrid"><a class="vcard wide" href="u09.html"><div class="thumb"><img loading="lazy" src="img/thumb/u09.jpg" alt=""><span class="dur">4:58</span><span class="play">▶</span></div><div class="vtext"><h4>單元四 設計你的工作流</h4><p>把你的重複工作，設計成完整工作流</p><ul class="topics"><li>工作流的三段</li><li>範例：一條完整工作流</li><li>工作流設計單（上）</li><li>工作流設計單（中）</li><li>工作流設計單（下）</li><li>輪到你動手</li><li>檢核你的工作流</li></ul></div><span class="seen-mark">已看過</span></a></div><img class="xy unit-xy mirror" src="img/character/smile.png" alt="小羊" loading="lazy"></section><section class="unit unit-5 left"><div class="unit-head"><span class="unit-tag">單元五</span><h3>Claude × Claude Code</h3><p>進階單元：桌機版整合，讓 Claude Code 直接操作你的電腦。</p></div><div class="vgrid"><a class="vcard wide" href="u10.html"><div class="thumb"><img loading="lazy" src="img/thumb/u10.jpg" alt=""><span class="dur">4:43</span><span class="play">▶</span></div><div class="vtext"><h4>單元五（上）Claude × Claude Code 分工與能力</h4><p>Claude × Claude Code，讓 AI 操作電腦</p><ul class="topics"><li>從聊天產出，到操作電腦</li><li>分工比較：擅長什麼</li><li>分工比較：在哪裡工作</li><li>分工比較：典型任務與操作</li><li>兩者怎麼搭配</li><li>能力地圖：電腦與檔案</li><li>能力地圖：空間與安裝</li></ul></div><span class="seen-mark">已看過</span></a><a class="vcard wide" href="u11.html"><div class="thumb"><img loading="lazy" src="img/thumb/u11.jpg" alt=""><span class="dur">4:49</span><span class="play">▶</span></div><div class="vtext"><h4>單元五（下）任務 G～K 實作</h4><p>用 Claude Code 管理與操作電腦</p><ul class="topics"><li>先準備練習用資料夾</li><li>任務 G：電腦健檢</li><li>任務 G：參考提示詞</li><li>任務 G：產出與檢核</li><li>任務 H：整理資料夾</li><li>任務 H：五個步驟</li><li>任務 H：檢核</li></ul></div><span class="seen-mark">已看過</span></a></div><img class="xy unit-xy" src="img/character/wave.png" alt="小羊" loading="lazy"></section>
+  </section>
+  <section id="about" class="about frame">
+    <img class="xy about-xy" src="img/character/talk.png" alt="小羊" loading="lazy">
+    <div><h3>關於小羊AI講堂</h3>
+    <p>我是小羊。這裡的每一門課都是我自己講、自己示範的：影片負責帶你看一遍，文字講義讓你回頭查、直接複製提示詞來用。</p>
+    <p>建議照順序看，每看完一支就實際動手做一次，效果最好。</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <img class="logo" src="img/logo.png" alt="聯成電腦">
+  <p class="slogan">聯成電腦 讓你價值連城</p>
+  <p class="note">影片配音由 AI 語音生成・介面圖為示意圖</p>
+  <p class="note">© 2026 小羊AI講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
+  <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
+</footer>
+<script src="js/app.js?v=1797154685"></script>
+</body>
+</html>

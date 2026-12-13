@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任務 D 用 HTML 取代簡報｜Claude 入門到實戰｜小羊AI講堂</title>
+<meta name="description" content="做一個可分享的互動式報告頁">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1797154621">
+<link rel="icon" href="img/character/smile.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/>
+  <feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+   <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45" result="holes"/>
+   <feComposite in="SourceGraphic" in2="holes" operator="in" result="grainy"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="w"/>
+   <feDisplacementMap in="grainy" in2="w" scale="2.4"/>
+  </filter>
+</svg>
+
+<header class="board compact">
+ <div class="board-face">
+  
+<svg class="doodles" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+  <!-- 燈泡（黃） -->
+  <g stroke="#f6e08a" stroke-width="3.2" transform="translate(70 46)">
+   <path d="M30 0 C8 0 -4 22 8 40 C14 49 16 54 16 62 L44 62 C44 54 46 49 52 40 C64 22 52 0 30 0Z"/>
+   <path d="M18 70 H42 M20 78 H40"/>
+   <path d="M30 -16 V-8 M-10 10 L-3 14 M70 10 L63 14 M-14 38 H-6 M66 38 H74" />
+  </g>
+  <!-- 星星（粉紅） -->
+  <g stroke="#f4a3b8" stroke-width="3">
+   <path d="M245 52 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z"/>
+   <path d="M905 40 l5 11 12 2 -9 8 2 12 -10 -6 -11 6 3 -12 -9 -8 12 -2z"/>
+  </g>
+  <!-- 閃光（藍） -->
+  <g stroke="#9fd0f0" stroke-width="3">
+   <path d="M820 120 v26 M807 133 h26 M811 124 l18 18 M829 124 l-18 18"/>
+   <path d="M160 220 v18 M151 229 h18"/>
+   <path d="M600 30 v16 M592 38 h16"/>
+  </g>
+  <!-- 對話框寫 AI（橘） -->
+  <g stroke="#f5b46b" stroke-width="3">
+   <path d="M700 60 C700 36 790 34 792 60 C794 86 740 88 724 86 L708 102 L712 84 C704 80 700 72 700 60Z"/>
+   <path d="M728 74 l9 -24 9 24 M731 66 h12 M758 50 v24"/>
+  </g>
+  <!-- 小羊（綠） -->
+  <g stroke="#a8dba0" stroke-width="3" transform="translate(860 190)">
+   <path d="M0 20 C-6 4 10 -6 20 0 C26 -10 44 -8 46 4 C58 2 64 18 54 26 C60 38 44 46 36 40 C28 50 8 46 6 36 C-6 36 -8 24 0 20Z"/>
+   <path d="M52 14 C62 10 70 16 68 24 C66 30 58 30 54 26"/>
+   <circle cx="62" cy="19" r="1.5"/>
+   <path d="M16 44 v12 M34 44 v12"/>
+  </g>
+  <!-- 螺旋與箭頭（白） -->
+  <g stroke="#f3f1ea" stroke-width="2.6" opacity=".8">
+   <path d="M120 250 c20 -30 60 -30 80 0 s60 30 80 0" />
+   <path d="M560 250 C600 230 640 232 680 250 M668 240 l14 10 -16 6"/>
+  </g>
+  <!-- 勾勾（黃） -->
+  <path stroke="#f6e08a" stroke-width="3.4" d="M330 230 l12 14 26 -30"/>
+ </g>
+</svg>
+  <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
+  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  
+  <div class="duty"><span>授課老師</span><b>小羊</b></div>
+ </div>
+ <div class="ledge"><i class="chalk c1"></i><i class="chalk c2"></i><i class="chalk c3"></i><i class="eraser"></i></div>
+</header>
+
+<main class="video-page" data-vid="u06">
+  <section class="v-hero">
+    <div class="v-hero-text">
+      <p class="kicker"><a href="index.html#units">Claude 入門到實戰</a>・單元三</p>
+      <h1>任務 D 用 HTML 取代簡報</h1>
+      <p class="tagline">做一個可分享的互動式報告頁</p>
+      <p class="intro">大家好，我是小羊。今天是第四個實作任務，用 HTML 取代簡報。我們要把一份會議資料，做成一個可以分享的互動式報告頁。</p>
+    </div>
+    <img class="xy hero-xy mirror" src="img/character/explain.png" alt="小羊" loading="lazy">
+  </section>
+  <section class="player-wrap">
+    <div class="player frame">
+      <div class="yt-box"><div id="player" data-yt="AOXiFzvk2OI"></div></div>
+    </div>
+    <aside class="chapters frame">
+      <h2>影片段落 <small>4:07</small></h2>
+      <ol><li><button class="seek" data-t="13.5"><span class="tm">0:13</span><span>任務 D 會用到的功能</span></button></li><li><button class="seek" data-t="23.0"><span class="tm">0:23</span><span>情境：開會都要做 PPT</span></button></li><li><button class="seek" data-t="36.2"><span class="tm">0:36</span><span>目標</span></button></li><li><button class="seek" data-t="44.4"><span class="tm">0:44</span><span>比較：製作與分享</span></button></li><li><button class="seek" data-t="61.5"><span class="tm">1:01</span><span>比較：互動與閱讀</span></button></li><li><button class="seek" data-t="79.3"><span class="tm">1:19</span><span>各有適合的場合</span></button></li><li><button class="seek" data-t="98.5"><span class="tm">1:38</span><span>操作步驟</span></button></li><li><button class="seek" data-t="113.3"><span class="tm">1:53</span><span>步驟一、二：素材與讀者</span></button></li><li><button class="seek" data-t="129.5"><span class="tm">2:09</span><span>參考提示詞</span></button></li><li><button class="seek" data-t="141.8"><span class="tm">2:22</span><span>版面由上到下</span></button></li><li><button class="seek" data-t="156.5"><span class="tm">2:37</span><span>步驟三：逐步調整</span></button></li><li><button class="seek" data-t="169.3"><span class="tm">2:49</span><span>步驟四：用手機檢查</span></button></li><li><button class="seek" data-t="181.3"><span class="tm">3:01</span><span>產出與檢核</span></button></li><li><button class="seek" data-t="203.1"><span class="tm">3:23</span><span>分享前確認對象</span></button></li><li><button class="seek" data-t="213.0"><span class="tm">3:33</span><span>延伸：補助後學費試算器</span></button></li><li><button class="seek" data-t="222.0"><span class="tm">3:42</span><span>小結</span></button></li></ol>
+    </aside>
+  </section>
+  <h2 class="doc-title"><span>文字講義</span></h2>
+  <p class="doc-note">影片的每一段都整理在下面。點「▶」可以直接跳到影片的那一段。</p>
+  <div class="doc"><section class="lesson" id="s02" data-t="13.5"><div class="lesson-head"><h3>任務 D 會用到的功能</h3><button class="seek" data-t="13.5">▶ 0:13</button></div><div class="cards n2"><div class="card hl"><h4>互動網頁成品</h4><ul><li>可篩選、切換分頁</li><li>手機也好讀</li></ul></div><div class="card"><h4>分享</h4><ul><li>一個連結</li><li>永遠是最新版</li></ul></div></div><p class="say">任務 D 會用到兩個功能。第一個是互動網頁成品。第二個是分享，用一個連結，就能把報告交給別人。</p></section><section class="lesson" id="s03" data-t="23.0"><div class="lesson-head"><h3>情境：開會都要做 PPT</h3><button class="seek" data-t="23.0">▶ 0:23</button></div><div class="cards n3"><div class="card"><h4>內容</h4><ul><li>多半是數據與說明</li></ul></div><div class="card"><h4>排版</h4><ul><li>很耗時</li></ul></div><div class="card hl"><h4>傳檔</h4><ul><li>版本常常混亂</li></ul></div></div><p class="say">先看情境。每次開會，都要做一份 PPT。但內容多半是數據和說明，排版卻很耗時。檔案傳來傳去，版本還常常搞混。有沒有更好的方式？</p></section><section class="lesson" id="s04" data-t="36.2"><div class="lesson-head"><h3>目標</h3><button class="seek" data-t="36.2">▶ 0:36</button></div><ol class="steps"><li><span class="n">1</span><span>把會議資料做成一個網頁</span></li><li><span class="n">2</span><span>用連結分享</span></li><li><span class="n">3</span><span>主管用手機也能看</span></li></ol><p class="say">這個任務的目標，是把一份會議資料，做成一個網頁。然後用連結分享，主管用手機也能直接看。</p></section><section class="lesson" id="s05" data-t="44.4"><div class="lesson-head"><h3>比較：製作與分享</h3><button class="seek" data-t="44.4">▶ 0:44</button></div><div class="cards n2"><div class="card"><h4>傳統簡報</h4><ul><li>製作：排版耗時</li><li>分享：傳檔案，版本易亂</li></ul></div><div class="card hl"><h4>HTML 報告頁</h4><ul><li>製作：給內容即可產出</li><li>分享：一個連結，永遠最新</li></ul></div></div><p class="say">我們來比較傳統簡報和 HTML 報告頁。製作時間，傳統簡報排版耗時。HTML 報告頁，只要給內容就能產出。分享方式，傳統簡報要傳檔案，版本容易亂。HTML 報告頁只要一個連結，永遠都是最新版。</p></section><section class="lesson" id="s06" data-t="61.5"><div class="lesson-head"><h3>比較：互動與閱讀</h3><button class="seek" data-t="61.5">▶ 1:01</button></div><div class="cards n2"><div class="card"><h4>傳統簡報</h4><ul><li>互動：靜態</li><li>手機：需要放大</li></ul></div><div class="card hl"><h4>HTML 報告頁</h4><ul><li>互動：篩選、分頁、展開</li><li>手機：自動適應螢幕</li></ul></div></div><p class="say">再看互動性。傳統簡報是靜態的。HTML 報告頁可以篩選、切換分頁，還能展開細節。最後，比較在手機上閱讀。傳統簡報在手機上要放大才看得清楚。HTML 報告頁會自動適應螢幕。</p></section><section class="lesson" id="s07" data-t="79.3"><div class="lesson-head"><h3>各有適合的場合</h3><button class="seek" data-t="79.3">▶ 1:19</button></div><div class="cards n2"><div class="card"><h4>傳統簡報</h4><ul><li>正式提案</li><li>投影演講</li></ul></div><div class="card hl"><h4>HTML 報告頁</h4><ul><li>數據報告</li><li>內部進度</li><li>說明頁</li></ul></div></div><p class="say">不過，兩者各有適合的場合。正式提案和投影演講，還是適合傳統簡報。數據報告、內部進度和說明頁，就很適合做成 HTML 報告頁。</p></section><section class="keypoint" data-t="91.1"><div class="note"><p class="big">一個連結，永遠最新</p><p class="cap">不再傳檔案，不再版本混亂</p><p class="say">HTML 報告頁最大的好處，是一個連結，永遠是最新版。你改了內容，大家打開的就是改好的版本。</p><button class="seek" data-t="91.1">▶ 從 1:31 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s09" data-t="98.5"><div class="lesson-head"><h3>操作步驟</h3><button class="seek" data-t="98.5">▶ 1:38</button></div><ol class="steps"><li><span class="n">1</span><span>提供素材</span></li><li><span class="n">2</span><span>指定讀者與重點</span></li><li><span class="n">3</span><span>做成網頁，逐步調整</span></li><li><span class="n">4</span><span>分享連結，用手機檢查</span></li></ol><p class="say">操作分成四個步驟。第一，提供素材。第二，指定讀者和重點。第三，請 Claude 做成網頁，再逐步要求調整。第四，分享連結給同組同學，用手機打開檢查。</p></section><section class="lesson" id="s10" data-t="113.3"><div class="lesson-head"><h3>步驟一、二：素材與讀者</h3><button class="seek" data-t="113.3">▶ 1:53</button></div><div class="cards n2"><div class="card"><h4>素材</h4><ul><li>月報數據</li><li>專案進度</li><li>會議重點</li></ul></div><div class="card hl"><h4>讀者與重點</h4><ul><li>給主管看</li><li>三分鐘內看懂</li></ul></div></div><p class="say">第一步，提供素材。可以是月報數據、專案進度，或是會議重點。第二步，指定讀者和重點。例如，給主管看，要在三分鐘內看懂。讀者講清楚，版面和用詞才會對。</p></section><section class="lesson" id="s11" data-t="129.5"><div class="lesson-head"><h3>參考提示詞</h3><button class="seek" data-t="129.5">▶ 2:09</button></div><div class="prompt"><div class="prompt-head"><span>參考提示詞</span><button class="copy" type="button">複製</button></div><pre>請把以下月報內容做成一個網頁報告，給行銷群主管閱讀。
+要求：最上方 3 個關鍵數字卡片；中間是各產品線的業績長條圖；
+下方用分頁切換「本月成果／下月計畫／風險」。手機也要好讀，配色簡潔專業。</pre></div><p class="say">這是任務 D 的參考提示詞。它請 Claude 把月報內容做成網頁報告，讀者是行銷群主管。接著，把版面由上到下，一層一層講清楚。</p></section><section class="lesson" id="s12" data-t="141.8"><div class="lesson-head"><h3>版面由上到下</h3><button class="seek" data-t="141.8">▶ 2:22</button></div><ol class="steps"><li><span class="n">1</span><span>上方：三個關鍵數字卡片</span></li><li><span class="n">2</span><span>中間：各產品線業績長條圖</span></li><li><span class="n">3</span><span>下方：分頁切換成果、計畫、風險</span></li><li><span class="n">4</span><span>手機好讀，配色簡潔專業</span></li></ol><p class="say">最上方，是三個關鍵數字卡片。中間，是各產品線的業績長條圖。下方，用分頁切換本月成果、下月計畫和風險。最後還要求，手機也要好讀，配色簡潔專業。</p></section><section class="lesson" id="s13" data-t="156.5"><div class="lesson-head"><h3>步驟三：逐步調整</h3><button class="seek" data-t="156.5">▶ 2:37</button></div><ul class="bullets"><li>版面</li><li>配色</li><li>加入圖表或分頁</li></ul><ol class="steps"><li><span class="n">1</span><span>先看第一版</span></li><li><span class="n">2</span><span>一次提一個修改</span></li><li><span class="n">3</span><span>再看結果</span></li><li><span class="n">4</span><span>滿意為止</span></li></ol><p class="say">第三步，Claude 做出第一版之後，再逐步要求調整。版面、配色，或是加入圖表和分頁，都可以用對話告訴它。一次提一個修改，比較容易看出效果。</p></section><section class="lesson" id="s14" data-t="169.3"><div class="lesson-head"><h3>步驟四：用手機檢查</h3><button class="seek" data-t="169.3">▶ 2:49</button></div><ol class="steps"><li><span class="n">1</span><span>分享連結給同組同學</span></li><li><span class="n">2</span><span>用手機打開</span></li><li><span class="n">3</span><span>檢查是否好讀</span></li></ol><p class="say">第四步，練習分享。把連結分享給同組的同學，請大家用手機打開，檢查是不是好讀。主管很常在手機上看報告，所以這一步不能省。</p></section><section class="lesson" id="s15" data-t="181.3"><div class="lesson-head"><h3>產出與檢核</h3><button class="seek" data-t="181.3">▶ 3:01</button></div><div class="cards n2"><div class="card"><h4>產出</h4><ul><li>一個可分享的</li><li>HTML 報告頁</li></ul></div><div class="card hl"><h4>檢核</h4><ul><li>手機可正常閱讀</li><li>數字與原始資料一致</li><li>不含製作過程說明</li></ul></div></div><p class="say">完成後的產出，是一個可以分享的 HTML 報告頁。檢核看三件事。手機可以正常閱讀。數字和原始資料一致。頁面上不含製作過程的說明文字。</p></section><section class="keypoint" data-t="195.1"><div class="note"><p class="big">數字一致，再分享</p><p class="cap">分享之前，逐一核對</p><p class="say">特別提醒，網頁做得再漂亮，數字都要和原始資料一致。分享出去之前，記得逐一核對。</p><button class="seek" data-t="195.1">▶ 從 3:15 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s17" data-t="203.1"><div class="lesson-head"><h3>分享前確認對象</h3><button class="seek" data-t="203.1">▶ 3:23</button></div><ul class="bullets"><li>成品預設只有自己看得到</li><li>分享前確認權限範圍</li></ul><ol class="steps"><li><span class="n">1</span><span>確認要給誰看</span></li><li><span class="n">2</span><span>設定分享權限</span></li><li><span class="n">3</span><span>再送出連結</span></li></ol><p class="say">分享的時候，還有一條使用守則。成品預設只有你自己看得到。分享之前，先確認權限範圍，只給需要看的人。</p></section><section class="lesson" id="s18" data-t="213.0"><div class="lesson-head"><h3>延伸：補助後學費試算器</h3><button class="seek" data-t="213.0">▶ 3:33</button></div><ul class="bullets"><li>課程顧問現場使用</li><li>輸入條件</li><li>立即算出學費</li></ul><ol class="steps"><li><span class="n">1</span><span>做成互動網頁</span></li><li><span class="n">2</span><span>顧問帶著現場用</span></li><li><span class="n">3</span><span>幫學員試算補助後學費</span></li></ol><p class="say">學會之後，可以延伸做一個補助後學費試算器。這是一個互動網頁，讓課程顧問在現場，直接幫學員試算。</p></section><section class="lesson" id="s19" data-t="222.0"><div class="lesson-head"><h3>小結</h3><button class="seek" data-t="222.0">▶ 3:42</button></div><ol class="steps"><li><span class="n">1</span><span>數據報告、內部進度用網頁</span></li><li><span class="n">2</span><span>指定讀者與重點</span></li><li><span class="n">3</span><span>版面由上到下講清楚</span></li><li><span class="n">4</span><span>手機檢查、數字核對</span></li></ol><p class="say">我們來做個小結。數據報告和內部進度，適合做成 HTML 報告頁。先指定讀者和重點，再把版面由上到下講清楚。最後用手機檢查，並且核對數字。下一個任務，我們要把會議錄音，整理成紀錄和待辦。我們下次見！</p></section></div>
+  <nav class="pager"><a class="prev" href="u05.html">← 任務 C 寫程式輔助作業</a><a class="next" href="u07.html">任務 E 從會議錄音到紀錄與待辦 →</a></nav>
+</main>
+<footer class="site-foot">
+  <img class="logo" src="img/logo.png" alt="聯成電腦">
+  <p class="slogan">聯成電腦 讓你價值連城</p>
+  <p class="note">影片配音由 AI 語音生成・介面圖為示意圖</p>
+  <p class="note">© 2026 小羊AI講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
+  <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
+</footer>
+<script src="js/app.js?v=1797154685"></script>
+</body>
+</html>

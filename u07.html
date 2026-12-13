@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任務 E 從會議錄音到紀錄與待辦｜Claude 入門到實戰｜小羊AI講堂</title>
+<meta name="description" content="從會議錄音到紀錄與待辦">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1797154621">
+<link rel="icon" href="img/character/smile.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/>
+  <feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+   <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.45" result="holes"/>
+   <feComposite in="SourceGraphic" in2="holes" operator="in" result="grainy"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="w"/>
+   <feDisplacementMap in="grainy" in2="w" scale="2.4"/>
+  </filter>
+</svg>
+
+<header class="board compact">
+ <div class="board-face">
+  
+<svg class="doodles" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+  <!-- 燈泡（黃） -->
+  <g stroke="#f6e08a" stroke-width="3.2" transform="translate(70 46)">
+   <path d="M30 0 C8 0 -4 22 8 40 C14 49 16 54 16 62 L44 62 C44 54 46 49 52 40 C64 22 52 0 30 0Z"/>
+   <path d="M18 70 H42 M20 78 H40"/>
+   <path d="M30 -16 V-8 M-10 10 L-3 14 M70 10 L63 14 M-14 38 H-6 M66 38 H74" />
+  </g>
+  <!-- 星星（粉紅） -->
+  <g stroke="#f4a3b8" stroke-width="3">
+   <path d="M245 52 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z"/>
+   <path d="M905 40 l5 11 12 2 -9 8 2 12 -10 -6 -11 6 3 -12 -9 -8 12 -2z"/>
+  </g>
+  <!-- 閃光（藍） -->
+  <g stroke="#9fd0f0" stroke-width="3">
+   <path d="M820 120 v26 M807 133 h26 M811 124 l18 18 M829 124 l-18 18"/>
+   <path d="M160 220 v18 M151 229 h18"/>
+   <path d="M600 30 v16 M592 38 h16"/>
+  </g>
+  <!-- 對話框寫 AI（橘） -->
+  <g stroke="#f5b46b" stroke-width="3">
+   <path d="M700 60 C700 36 790 34 792 60 C794 86 740 88 724 86 L708 102 L712 84 C704 80 700 72 700 60Z"/>
+   <path d="M728 74 l9 -24 9 24 M731 66 h12 M758 50 v24"/>
+  </g>
+  <!-- 小羊（綠） -->
+  <g stroke="#a8dba0" stroke-width="3" transform="translate(860 190)">
+   <path d="M0 20 C-6 4 10 -6 20 0 C26 -10 44 -8 46 4 C58 2 64 18 54 26 C60 38 44 46 36 40 C28 50 8 46 6 36 C-6 36 -8 24 0 20Z"/>
+   <path d="M52 14 C62 10 70 16 68 24 C66 30 58 30 54 26"/>
+   <circle cx="62" cy="19" r="1.5"/>
+   <path d="M16 44 v12 M34 44 v12"/>
+  </g>
+  <!-- 螺旋與箭頭（白） -->
+  <g stroke="#f3f1ea" stroke-width="2.6" opacity=".8">
+   <path d="M120 250 c20 -30 60 -30 80 0 s60 30 80 0" />
+   <path d="M560 250 C600 230 640 232 680 250 M668 240 l14 10 -16 6"/>
+  </g>
+  <!-- 勾勾（黃） -->
+  <path stroke="#f6e08a" stroke-width="3.4" d="M330 230 l12 14 26 -30"/>
+ </g>
+</svg>
+  <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
+  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  
+  <div class="duty"><span>授課老師</span><b>小羊</b></div>
+ </div>
+ <div class="ledge"><i class="chalk c1"></i><i class="chalk c2"></i><i class="chalk c3"></i><i class="eraser"></i></div>
+</header>
+
+<main class="video-page" data-vid="u07">
+  <section class="v-hero">
+    <div class="v-hero-text">
+      <p class="kicker"><a href="index.html#units">Claude 入門到實戰</a>・單元三</p>
+      <h1>任務 E 從會議錄音到紀錄與待辦</h1>
+      <p class="tagline">從會議錄音到紀錄與待辦</p>
+      <p class="intro">大家好，我是小羊。今天是第五個實作任務。我們要把會議錄音的逐字稿，整理成會議紀錄，再產出一份待辦清單。</p>
+    </div>
+    <img class="xy hero-xy mirror" src="img/character/explain.png" alt="小羊" loading="lazy">
+  </section>
+  <section class="player-wrap">
+    <div class="player frame">
+      <div class="yt-box"><div id="player" data-yt="H9dpEHGOAFk"></div></div>
+    </div>
+    <aside class="chapters frame">
+      <h2>影片段落 <small>3:25</small></h2>
+      <ol><li><button class="seek" data-t="16.0"><span class="tm">0:16</span><span>任務 E 會用到的功能</span></button></li><li><button class="seek" data-t="28.6"><span class="tm">0:29</span><span>情境：一小時錄音</span></button></li><li><button class="seek" data-t="42.8"><span class="tm">0:43</span><span>目標：決策導向的紀錄</span></button></li><li><button class="seek" data-t="61.2"><span class="tm">1:01</span><span>操作步驟</span></button></li><li><button class="seek" data-t="76.2"><span class="tm">1:16</span><span>步驟一：上傳逐字稿</span></button></li><li><button class="seek" data-t="88.5"><span class="tm">1:28</span><span>步驟二：指定紀錄格式</span></button></li><li><button class="seek" data-t="105.3"><span class="tm">1:45</span><span>為什麼要分已決議、待討論</span></button></li><li><button class="seek" data-t="119.3"><span class="tm">1:59</span><span>步驟三：待辦事項</span></button></li><li><button class="seek" data-t="129.0"><span class="tm">2:09</span><span>參考提示詞</span></button></li><li><button class="seek" data-t="153.2"><span class="tm">2:33</span><span>步驟四：建立寄信草稿</span></button></li><li><button class="seek" data-t="167.8"><span class="tm">2:48</span><span>對外動作由本人確認</span></button></li><li><button class="seek" data-t="174.6"><span class="tm">2:55</span><span>產出與檢核</span></button></li><li><button class="seek" data-t="185.1"><span class="tm">3:05</span><span>小結</span></button></li></ol>
+    </aside>
+  </section>
+  <h2 class="doc-title"><span>文字講義</span></h2>
+  <p class="doc-note">影片的每一段都整理在下面。點「▶」可以直接跳到影片的那一段。</p>
+  <div class="doc"><section class="lesson" id="s02" data-t="16.0"><div class="lesson-head"><h3>任務 E 會用到的功能</h3><button class="seek" data-t="16.0">▶ 0:16</button></div><div class="cards n3"><div class="card"><h4>檔案分析</h4><ul><li>讀懂逐字稿</li></ul></div><div class="card hl"><h4>文件</h4><ul><li>產出會議紀錄</li></ul></div><div class="card"><h4>連接器</h4><ul><li>建立 Gmail 草稿</li></ul></div></div><p class="say">任務 E 會用到三個功能。檔案分析，讓 Claude 讀懂逐字稿。文件，用來產出會議紀錄。連接器，進階的時候，用來建立寄給與會者的 Gmail 草稿。</p></section><section class="lesson" id="s03" data-t="28.6"><div class="lesson-head"><h3>情境：一小時錄音</h3><button class="seek" data-t="28.6">▶ 0:29</button></div><div class="cards n2"><div class="card"><h4>會議錄音</h4><ul><li>六十分鐘</li></ul></div><div class="card hl"><h4>整理紀錄</h4><ul><li>一小時以上</li></ul></div></div><p class="say">先看情境。一場會議錄音六十分鐘。整理成紀錄，卻要花一個小時以上。開完會還要再花一小時，這段時間能不能省下來？</p></section><section class="lesson" id="s04" data-t="42.8"><div class="lesson-head"><h3>目標：決策導向的紀錄</h3><button class="seek" data-t="42.8">▶ 0:43</button></div><div class="cards n2"><div class="card"><h4>不是逐字稿</h4><ul><li>誰說了什麼</li><li>照時間順序</li></ul></div><div class="card hl"><h4>決策導向</h4><ul><li>依議題整理</li><li>只記結論</li><li>產出待辦清單</li></ul></div></div><p class="say">這個任務的目標，是把逐字稿整理成決策導向的會議紀錄。決策導向的意思是，不記誰說了什麼，也不照時間順序。而是依照議題整理，只記結論。最後再產出一份待辦清單。</p></section><section class="keypoint" data-t="54.9"><div class="note"><p class="big">只記結論</p><p class="cap">紀錄是為了下一步行動，不是重播會議</p><p class="say">好的會議紀錄，只記結論。它是為了下一步的行動，而不是把會議重播一次。</p><button class="seek" data-t="54.9">▶ 從 0:55 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s06" data-t="61.2"><div class="lesson-head"><h3>操作步驟</h3><button class="seek" data-t="61.2">▶ 1:01</button></div><ol class="steps"><li><span class="n">1</span><span>上傳逐字稿</span></li><li><span class="n">2</span><span>指定紀錄格式</span></li><li><span class="n">3</span><span>列出待辦事項</span></li><li><span class="n">4</span><span>進階：建立寄信草稿</span></li></ol><p class="say">操作分成四個步驟。第一，上傳逐字稿。第二，指定紀錄格式。第三，請 Claude 列出待辦事項。第四是進階，用 Gmail 連接器，建立寄給與會者的草稿。</p></section><section class="lesson" id="s07" data-t="76.2"><div class="lesson-head"><h3>步驟一：上傳逐字稿</h3><button class="seek" data-t="76.2">▶ 1:16</button></div><div class="cards n3"><div class="card"><h4>錄音筆</h4><ul><li>匯出逐字稿</li></ul></div><div class="card"><h4>NotebookLM</h4><ul><li>匯出逐字稿</li></ul></div><div class="card"><h4>會議軟體</h4><ul><li>匯出逐字稿</li></ul></div></div><p class="say">第一步，上傳逐字稿。逐字稿從哪裡來都可以。錄音筆、NotebookLM，或是會議軟體匯出的逐字稿，都能直接使用。</p></section><section class="lesson" id="s08" data-t="88.5"><div class="lesson-head"><h3>步驟二：指定紀錄格式</h3><button class="seek" data-t="88.5">▶ 1:28</button></div><div class="cards n3"><div class="card"><h4>依議題整理</h4><ul><li>同一件事放一起</li></ul></div><div class="card"><h4>只記結論</h4><ul><li>結論與數字</li></ul></div><div class="card hl"><h4>分兩類</h4><ul><li>已決議</li><li>待討論</li></ul></div></div><p class="say">第二步，指定紀錄的格式。有三個要求。第一，依議題整理，同一件事放在一起。第二，只記結論和數字。第三，把內容分成兩類，已決議和待討論。</p></section><section class="lesson" id="s09" data-t="105.3"><div class="lesson-head"><h3>為什麼要分已決議、待討論</h3><button class="seek" data-t="105.3">▶ 1:45</button></div><div class="cards n2"><div class="card hl"><h4>已決議</h4><ul><li>可以開始執行</li></ul></div><div class="card"><h4>待討論</h4><ul><li>下次會議</li><li>要繼續談</li></ul></div></div><p class="say">為什麼要分成已決議和待討論？因為已決議的事情，可以馬上開始執行。待討論的事情，要留到下次會議繼續談。分開來寫，大家一看就知道，哪些事情已經定案。</p></section><section class="lesson" id="s10" data-t="119.3"><div class="lesson-head"><h3>步驟三：待辦事項</h3><button class="seek" data-t="119.3">▶ 1:59</button></div><div class="cards n3"><div class="card"><h4>事項</h4><ul><li>要做什麼</li></ul></div><div class="card hl"><h4>負責人</h4><ul><li>誰來做</li></ul></div><div class="card"><h4>期限</h4><ul><li>何時完成</li></ul></div></div><p class="say">第三步，請 Claude 列出待辦事項。每一項都要有三個欄位：事項、負責人，還有期限。沒有負責人的待辦，通常就不會有人去做。</p></section><section class="lesson" id="s11" data-t="129.0"><div class="lesson-head"><h3>參考提示詞</h3><button class="seek" data-t="129.0">▶ 2:09</button></div><div class="prompt"><div class="prompt-head"><span>參考提示詞</span><button class="copy" type="button">複製</button></div><pre>這是今天課程規劃會議的逐字稿。請整理成會議紀錄：
+依議題分段，每段只寫結論與數字，分成「已決議」和「待討論」；
+最後列出待辦事項表（事項、負責人、期限）。不要寫逐字稿內容或時間碼。</pre></div><p class="say">這是任務 E 的參考提示詞。它把剛剛的要求，全部寫了進去。依議題分段，每段只寫結論和數字，分成已決議和待討論。最後列出待辦事項表。</p></section><section class="keypoint" data-t="143.2"><div class="note"><p class="big">說清楚不要什麼</p><p class="cap">不要寫逐字稿內容或時間碼</p><p class="say">提示詞的最後一句，是不要寫逐字稿內容或時間碼。除了說要什麼，也要說清楚不要什麼。這就是提示詞六要素裡的限制。</p><button class="seek" data-t="143.2">▶ 從 2:23 看這段</button></div><img class="xy kp-xy" src="img/character/think.png" alt="小羊" loading="lazy"></section><section class="lesson" id="s13" data-t="153.2"><div class="lesson-head"><h3>步驟四：建立寄信草稿</h3><button class="seek" data-t="153.2">▶ 2:33</button></div><ul class="bullets"><li>用 Gmail 連接器</li><li>寄給與會者</li><li>本人確認後才寄出</li></ul><ol class="steps"><li><span class="n">1</span><span>Claude 建立草稿</span></li><li><span class="n">2</span><span>你檢查內容與收件人</span></li><li><span class="n">3</span><span>確認後由你寄出</span></li></ol><p class="say">第四步是進階做法。用 Gmail 連接器，建立一封寄給與會者的草稿。注意，是建立草稿。內容和收件人由你本人確認之後，才寄出去。</p></section><section class="lesson" id="s14" data-t="167.8"><div class="lesson-head"><h3>對外動作由本人確認</h3><button class="seek" data-t="167.8">▶ 2:48</button></div><div class="cards n4"><div class="card"><h4>寄信</h4><ul><li>自己看過</li></ul></div><div class="card"><h4>送出表單</h4><ul><li>自己看過</li></ul></div><div class="card"><h4>發布</h4><ul><li>自己看過</li></ul></div><div class="card hl"><h4>刪除</h4><ul><li>自己看過</li></ul></div></div><p class="say">這是使用守則的其中一條，對外動作由本人確認。寄信、送出表單、發布和刪除，都要你自己看過，再同意。</p></section><section class="lesson" id="s15" data-t="174.6"><div class="lesson-head"><h3>產出與檢核</h3><button class="seek" data-t="174.6">▶ 2:55</button></div><div class="cards n2"><div class="card"><h4>產出</h4><ul><li>一份會議紀錄文件</li><li>一份待辦清單</li></ul></div><div class="card hl"><h4>檢核</h4><ul><li>與會者確認結論無誤</li><li>待辦都有負責人</li></ul></div></div><p class="say">完成後的產出，是一份會議紀錄文件，和一份待辦清單。檢核看兩件事。與會者確認，結論沒有錯誤。每一項待辦，都有負責人。</p></section><section class="lesson" id="s16" data-t="185.1"><div class="lesson-head"><h3>小結</h3><button class="seek" data-t="185.1">▶ 3:05</button></div><ol class="steps"><li><span class="n">1</span><span>依議題整理，只記結論</span></li><li><span class="n">2</span><span>分成已決議、待討論</span></li><li><span class="n">3</span><span>待辦要有負責人與期限</span></li><li><span class="n">4</span><span>寄信前由本人確認</span></li></ol><p class="say">我們來做個小結。會議紀錄要依議題整理，只記結論。內容分成已決議和待討論。待辦事項要有負責人和期限。寄信之前，一定由你本人確認。下一個任務，我們要把這套整理會議紀錄的做法，做成一個技能。我們下次見！</p></section></div>
+  <nav class="pager"><a class="prev" href="u06.html">← 任務 D 用 HTML 取代簡報</a><a class="next" href="u08.html">任務 F 把重複流程做成技能 →</a></nav>
+</main>
+<footer class="site-foot">
+  <img class="logo" src="img/logo.png" alt="聯成電腦">
+  <p class="slogan">聯成電腦 讓你價值連城</p>
+  <p class="note">影片配音由 AI 語音生成・介面圖為示意圖</p>
+  <p class="note">© 2026 小羊AI講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
+  <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
+</footer>
+<script src="js/app.js?v=1797154685"></script>
+</body>
+</html>
