@@ -1,0 +1,31 @@
+# 小羊AI講堂｜Claude 入門到實戰
+
+> 小羊AI講堂「Claude 入門到實戰」：11 支短影片、約 53 分鐘，搭配完整文字講義與可直接複製的提示詞，從看懂 Claude 介面、認識五層功能，到排程、瀏覽器代勞、寫程式、網頁報告、會議紀錄、技能等六個實作任務，最後設計自己的工作流。適合零基礎、想把 Claude 用進工作的人，免費觀看。
+
+作者：小羊。每支影片頁都有完整文字講義、章節時間與可複製的提示詞。
+
+## 單元一 認識介面
+先看懂 Claude 的畫面，每個按鈕在哪、什麼時候用。
+- [單元一 認識介面](https://jls12290824.github.io/xiaoyang-ai-classroom/u01.html)：每個按鈕在哪、什麼時候用（7:12）
+
+## 單元二 功能地圖與實例
+五層功能，每一層都配一個工作實例。
+- [單元二 功能地圖與實例](https://jls12290824.github.io/xiaoyang-ai-classroom/u02.html)：五層功能，每個都有工作實例（7:14）
+
+## 單元三 六個實作任務
+排程、瀏覽器、寫程式、網頁報告、會議紀錄、技能，一次做一個。
+- [任務 A 設定自動化排程](https://jls12290824.github.io/xiaoyang-ai-classroom/u03.html)：每週一自動產出產業新聞摘要（5:12）
+- [任務 B 開瀏覽器代執行重複作業](https://jls12290824.github.io/xiaoyang-ai-classroom/u04.html)：批次蒐集競品課程資訊（4:11）
+- [任務 C 寫程式輔助作業](https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html)：合併並分析多份報名表（4:15）
+- [任務 D 用 HTML 取代簡報](https://jls12290824.github.io/xiaoyang-ai-classroom/u06.html)：做一個可分享的互動式報告頁（4:07）
+- [任務 E 從會議錄音到紀錄與待辦](https://jls12290824.github.io/xiaoyang-ai-classroom/u07.html)：從會議錄音到紀錄與待辦（3:25）
+- [任務 F 把重複流程做成技能](https://jls12290824.github.io/xiaoyang-ai-classroom/u08.html)：把重複流程，變成一句話就能啟動（3:15）
+
+## 單元四 設計你的工作流
+把自己的一項重複工作，設計成可以反覆使用的工作流。
+- [單元四 設計你的工作流](https://jls12290824.github.io/xiaoyang-ai-classroom/u09.html)：把你的重複工作，設計成完整工作流（4:58）
+
+## 單元五 Claude × Claude Code
+進階單元：桌機版整合，讓 Claude Code 直接操作你的電腦。
+- [單元五（上）Claude × Claude Code 分工與能力](https://jls12290824.github.io/xiaoyang-ai-classroom/u10.html)：Claude × Claude Code，讓 AI 操作電腦（4:43）
+- [單元五（下）任務 G～K 實作](https://jls12290824.github.io/xiaoyang-ai-classroom/u11.html)：用 Claude Code 管理與操作電腦（4:49）

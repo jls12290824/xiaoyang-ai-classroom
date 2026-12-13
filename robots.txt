@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jls12290824.github.io/xiaoyang-ai-classroom/sitemap.xml
