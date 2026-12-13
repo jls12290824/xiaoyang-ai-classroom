@@ -76,3 +76,22 @@
     if (localStorage.getItem("xy-seen-" + id)) a.classList.add("seen");
   });
 })();
+
+// 捲動超過一個畫面高才顯示右下角「回到頂部」
+(function () {
+  const b = document.querySelector(".to-top-float");
+  if (!b) return;
+  const f = () => b.classList.toggle("show", scrollY > innerHeight * 0.8);
+  addEventListener("scroll", f, { passive: true }); f();
+})();
+
+// 「回上一頁」：從本站進來就回上一頁（保留原本捲動位置），否則回課程單元列表
+(function () {
+  const a = document.querySelector("a.back");
+  if (!a) return;
+  a.addEventListener("click", (e) => {
+    if (document.referrer && new URL(document.referrer).host === location.host && history.length > 1) {
+      e.preventDefault(); history.back();
+    }
+  });
+})();

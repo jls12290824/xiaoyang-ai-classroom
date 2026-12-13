@@ -366,3 +366,27 @@ h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); }
 /* 底色跟著手繪外框的弧度走，避免直角白邊露在框線外 */
 .frame, .card, .prompt, .lesson, .vcard, .btn, .shot-img { border-radius: var(--wobble); }
 .lesson:nth-child(odd) { border-radius: var(--wobble-2); }
+
+/* 章節清單：外框固定不動，只有清單本身捲動（避免框線切到字） */
+.chapters { max-height: none; overflow: visible; display: flex; flex-direction: column; }
+.chapters ol { max-height: 450px; overflow-y: auto; padding-right: 6px; }
+
+/* 練習提醒 */
+.tip { margin: -4px 0 16px; padding: 10px 14px; border-left: 4px solid var(--orange, #e08a3c);
+  background: rgba(242,207,91,.18); border-radius: 0 10px 10px 0; font-size: .98rem; }
+.tip b { margin-right: 10px; color: var(--green-d); }
+.tip-result { border-left-color: var(--green-d); background: rgba(109,154,104,.14); }
+
+/* 回上一頁／回到頂部 */
+html { scroll-behavior: smooth; }
+.back { display: inline-block; margin-bottom: 6px; padding: 2px 14px; color: var(--ink); text-decoration: none;
+  border: 1.8px solid var(--ink); border-radius: 16px 11px 15px 10px; background: var(--paper-2); font-size: .95rem; }
+.back:hover, .to-top:hover { background: rgba(242,207,91,.45); }
+.to-top-row { text-align: center; margin: 26px 0 0; }
+.to-top { display: inline-block; padding: 6px 22px; color: var(--ink); text-decoration: none;
+  border: 2px solid var(--ink); border-radius: var(--wobble); background: var(--paper-2); }
+.to-top-float { position: fixed; right: 22px; bottom: 22px; width: 46px; height: 46px; display: grid; place-items: center;
+  font-size: 1.4rem; color: var(--ink); text-decoration: none; background: var(--paper-2); border: 2px solid var(--ink);
+  border-radius: 50% 46% 52% 48%; box-shadow: 2px 3px 0 rgba(52,48,43,.25); opacity: 0; pointer-events: none;
+  transition: opacity .25s; z-index: 50; }
+.to-top-float.show { opacity: 1; pointer-events: auto; }
