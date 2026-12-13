@@ -392,3 +392,73 @@ html { scroll-behavior: smooth; }
 .to-top-float.show { opacity: 1; pointer-events: auto; }
 
 .unit { scroll-margin-top: 40px; }
+
+/* ==================== 手機自適應（放最後，覆蓋前面的設定） ==================== */
+.vgrid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.prompt pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 700px) {
+  :root { --wobble: 120px 14px 110px 14px / 14px 110px 14px 120px;
+          --wobble-2: 14px 110px 14px 120px / 120px 14px 110px 14px; }
+  main { padding: 0 14px 30px; }
+
+  /* 黑板：導覽在上、標題居中不換行、老師名牌在下，三者不重疊 */
+  .board { padding: 0 12px; margin-top: 12px; }
+  .board-face { min-height: 0; padding: 46px 12px 56px; border-width: 10px; }
+  .board-face::after { inset: -10px; border-width: 10px; }
+  .chalk-nav { left: 50%; transform: translateX(-50%); top: 8px; gap: 14px; white-space: nowrap; }
+  .chalk-nav a { font-size: .92rem; }
+  .chalk-title { font-size: clamp(2rem, 10.5vw, 2.7rem); letter-spacing: .05em; white-space: nowrap; }
+  .chalk-sub { font-size: .98rem; text-align: center; }
+  .duty { right: 14px; bottom: 10px; font-size: .9rem; padding: 0 10px; white-space: nowrap; }
+  .duty b { font-size: 1.05rem; }
+  .doodles { opacity: .4; }
+  .board.compact .board-face { padding: 42px 12px 48px; }
+  .board.compact .chalk-title { font-size: clamp(1.8rem, 9vw, 2.3rem); }
+  .board.compact .duty { bottom: 8px; font-size: .85rem; }
+  .board.compact .duty b { font-size: 1rem; }
+  .board.compact .doodles { opacity: .35; }
+  .ledge { margin: 0 6px; height: 12px; }
+  .eraser { width: 60px; height: 16px; top: -12px; }
+
+  /* 首頁 */
+  .hero { padding-top: 16px; gap: 10px; }
+  .hero h1 { font-size: 2rem; }
+  .hero-art .hero-xy { width: 210px; }
+  .bubble { font-size: .95rem; }
+  .goals .cards { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .goals .card { padding: 12px 12px 8px; }
+  .goals .card h4 { font-size: 1.05rem; }
+  .goals .card li { font-size: .9rem; }
+  .unit { margin-bottom: 40px; }
+  .unit-head h3 { font-size: 1.4rem; }
+  .vcard.wide { padding: 10px; gap: 10px; }
+  .about { padding: 22px 18px; gap: 10px; }
+  .about-xy { width: 130px; }
+
+  /* 影片頁 */
+  .back { font-size: .9rem; }
+  .v-hero h1 { font-size: 1.7rem; }
+  .tagline { font-size: 1.08rem; }
+  .intro { font-size: .95rem; }
+  .player { padding: 6px; }
+  .chapters ol { max-height: 260px; }
+  .chapters button { font-size: .92rem; }
+  .doc-note { font-size: .92rem; }
+  .lesson { padding: 18px 14px 12px; margin-bottom: 22px; }
+  .lesson-head { gap: 8px; }
+  .lesson-head h3 { font-size: 1.2rem; }
+  .lesson-head .seek { flex: none; }
+  .steps { flex-direction: column; gap: 8px; }
+  .steps li:not(:last-child)::after { content: none; }
+  .shot-img { padding: 5px; }
+  .prompt pre { font-size: .95rem; }
+  .tip { font-size: .92rem; padding: 8px 12px; }
+  .keypoint { margin-bottom: 24px; }
+  .keypoint .big { font-size: 1.45rem; }
+  .pager { flex-direction: column; gap: 10px; text-align: center; font-size: 1rem; }
+  .pager span:empty { display: none; }
+  .to-top-float { right: 14px; bottom: 14px; width: 42px; height: 42px; }
+  .site-foot .logo { height: 44px; }
+  .site-foot { padding-bottom: 72px; }
+}
