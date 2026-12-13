@@ -85,13 +85,3 @@
   addEventListener("scroll", f, { passive: true }); f();
 })();
 
-// 「回上一頁」：從本站進來就回上一頁（保留原本捲動位置），否則回課程單元列表
-(function () {
-  const a = document.querySelector("a.back");
-  if (!a) return;
-  a.addEventListener("click", (e) => {
-    if (document.referrer && new URL(document.referrer).host === location.host && history.length > 1) {
-      e.preventDefault(); history.back();
-    }
-  });
-})();
