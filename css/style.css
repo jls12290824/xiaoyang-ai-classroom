@@ -252,7 +252,7 @@ h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); }
 .site-foot .logo { height: 56px; }
 .site-foot .slogan { margin: 6px 0 0; font-size: 1.1rem; font-weight: 700; }
 .site-foot .note { margin: 2px 0 0; color: var(--ink-soft); font-size: .9rem; }
-.foot-xy { position: absolute; right: 6%; bottom: 12px; width: 120px; }
+.foot-xy { position: absolute; right: calc(6% + 70px); bottom: 12px; width: 120px; }
 
 /* ---------- 手機 ---------- */
 @media (max-width: 900px) {
