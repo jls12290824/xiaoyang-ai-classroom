@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>任務 C 寫程式輔助作業｜Claude 入門到實戰｜小羊AI講堂</title>
+<title>任務 C 寫程式輔助作業｜Claude 入門到實戰｜小羊講堂</title>
 <meta name="description" content="合併並分析多份報名表。大家好，我是小羊。今天是第三個實作任務，寫程式輔助作業。先別擔心，你不需要會寫程式。程式由 Claude 來寫，也由它來執行。">
 <link rel="canonical" href="https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html">
 <meta name="author" content="小羊">
 <meta property="og:type" content="video.other">
-<meta property="og:site_name" content="小羊AI講堂">
-<meta property="og:title" content="任務 C 寫程式輔助作業｜Claude 入門到實戰｜小羊AI講堂">
+<meta property="og:site_name" content="小羊講堂">
+<meta property="og:title" content="任務 C 寫程式輔助作業｜Claude 入門到實戰｜小羊講堂">
 <meta property="og:description" content="合併並分析多份報名表。大家好，我是小羊。今天是第三個實作任務，寫程式輔助作業。先別擔心，你不需要會寫程式。程式由 Claude 來寫，也由它來執行。">
 <meta property="og:url" content="https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html">
 <meta property="og:image" content="https://jls12290824.github.io/xiaoyang-ai-classroom/img/thumb/u05.jpg">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "任務 C 寫程式輔助作業｜Claude 入門到實戰", "description": "合併並分析多份報名表。大家好，我是小羊。今天是第三個實作任務，寫程式輔助作業。先別擔心，你不需要會寫程式。程式由 Claude 來寫，也由它來執行。", "thumbnailUrl": ["https://jls12290824.github.io/xiaoyang-ai-classroom/img/thumb/u05.jpg", "https://i.ytimg.com/vi/AWqJ9Q0MaGg/maxresdefault.jpg"], "uploadDate": "2026-12-13T09:00:00+08:00", "duration": "PT4M15S", "inLanguage": "zh-Hant-TW", "isAccessibleForFree": true, "learningResourceType": "教學影片", "educationalLevel": "入門", "author": {"@type": "Person", "name": "小羊"}, "publisher": {"@type": "Organization", "name": "小羊講堂", "slogan": "把 AI 用進生活，一起學、一起好", "logo": "https://jls12290824.github.io/xiaoyang-ai-classroom/img/logo.png", "founder": {"@type": "Person", "name": "小羊"}}, "url": "https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html", "isPartOf": {"@type": "Course", "name": "Claude 入門到實戰", "url": "https://jls12290824.github.io/xiaoyang-ai-classroom/"}, "transcript": "大家好，我是小羊。今天是第三個實作任務，寫程式輔助作業。先別擔心，你不需要會寫程式。程式由 Claude 來寫，也由它來執行。 任務 C 會用到三個功能。程式執行，讓 Claude 自己寫程式、自己跑。檔案分析，讓它讀懂每一份 Excel。數據儀表板，把統計結果變成圖表。 先看情境。十個地區，各交了一份報名 Excel，但是格式略有不同。你要把它們合併起來，去除重複，再統計各課程的人數。如果手動複製貼上，要花多少時間？ 這個任務的重點是，不會寫程式也能用。你只要說清楚，你要的結果是什麼。寫程式和執行，都交給 Claude。 操作一共有五個步驟。第一，一次上傳十份 Excel。第二，說明你要的結果，並且請 Claude 先描述各檔的差異。第三，檢查合併後的筆數和重複筆數。第四，把統計結果做成數據儀表板。第五，如果每個月都要做，就請它寫成自動執行的程式。 第一步，一次上傳十份 Excel。上傳之前，請先去除個資，或是使用範例檔。學員的姓名、電話、身分證號，都不要直接上傳。這是使用守則的第一條。 第二步，說明你要的結果。但是請它先描述各檔的差異，再開始處理。因為十份檔案的欄位名稱不完全一致。先看看它的理解對不對，確認之後再合併，就不容易出錯。 這是任務 C 的參考提示詞。開頭先說明，這是十個地區的報名表，欄位名稱不完全一致。接著，用編號列出四件要做的事。編號清楚，Claude 就會照順序一件一件完成。 我們逐一看這四件事。第一，統一成五個欄位：姓名、電話、課程、地區和報名日期。第二，依照電話加課程去除重複，並且告訴你刪了幾筆。第三，統計各課程和各地區的報名人數。第四，產出合併後的 Excel，和一個統計儀表板。 為什麼要用電話加課程，來判斷重複？因為同一個人，同一門課報了兩次，應該只算一筆。但是同一個人，報了兩門不同的課，就是兩筆不同的報名。判斷規則寫清楚，統計的數字才會正確。 第三步，檢查合併後的筆數。有一個簡單的公式。合併筆數，應該等於各檔筆數的加總，減掉重複筆數。如果數字對不起來，就請 Claude 說明差在哪裡。 程式跑得很快，但數字一定要對得起來。你也要能說明，哪些筆資料被判定為重複。 第四步，請 Claude 把統計結果，做成數據儀表板。各課程和各地區的報名人數，變成圖表之後，一眼就能看出差異。 第五步是進階做法。如果這件事每個月都要做，就請 Claude 把處理步驟，寫成 Google Apps Script。簡稱 GAS。把它放進 Google 試算表，之後就能自動執行。 完成後的產出，是合併後的 Excel 和統計儀表板。進階的話，還會有一支 GAS 程式。檢核看兩件事。合併筆數，等於各檔筆數加總減掉重複。而且你能說明，哪些筆被判定為重複。 學會之後，可以延伸到其他工作。例如，寫一支小程式，依照範本，自動產生五十張結業證書的 PDF。以前要一張一張改名字，現在交給程式就好。 我們來做個小結。上傳前，先去除個資。請 Claude 先描述差異，確認後再處理。去重複的規則，要寫清楚。最後，數字一定要對得起來。下一個任務，我們要用 HTML 網頁，取代傳統的簡報。我們下次見！", "embedUrl": "https://www.youtube.com/embed/AWqJ9Q0MaGg", "sameAs": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg", "hasPart": [{"@type": "Clip", "name": "任務 C 會用到的功能", "startOffset": 15, "endOffset": 29, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=15s"}, {"@type": "Clip", "name": "情境：十份報名表", "startOffset": 29, "endOffset": 54, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=29s"}, {"@type": "Clip", "name": "操作步驟", "startOffset": 54, "endOffset": 74, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=54s"}, {"@type": "Clip", "name": "步驟一：上傳前先去除個資", "startOffset": 74, "endOffset": 87, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=74s"}, {"@type": "Clip", "name": "步驟二：先描述差異", "startOffset": 87, "endOffset": 102, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=87s"}, {"@type": "Clip", "name": "參考提示詞", "startOffset": 102, "endOffset": 118, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=102s"}, {"@type": "Clip", "name": "四件要做的事", "startOffset": 118, "endOffset": 140, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=118s"}, {"@type": "Clip", "name": "為什麼用電話＋課程去重複", "startOffset": 140, "endOffset": 155, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=140s"}, {"@type": "Clip", "name": "步驟三：檢查筆數", "startOffset": 155, "endOffset": 177, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=155s"}, {"@type": "Clip", "name": "步驟四：做成儀表板", "startOffset": 177, "endOffset": 189, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=177s"}, {"@type": "Clip", "name": "步驟五：每月自動化", "startOffset": 189, "endOffset": 202, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=189s"}, {"@type": "Clip", "name": "產出與檢核", "startOffset": 202, "endOffset": 219, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=202s"}, {"@type": "Clip", "name": "延伸：批次產生結業證書", "startOffset": 219, "endOffset": 231, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=219s"}, {"@type": "Clip", "name": "小結", "startOffset": 231, "endOffset": 255, "url": "https://www.youtube.com/watch?v=AWqJ9Q0MaGg&t=231s"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "小羊AI講堂", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/"}, {"@type": "ListItem", "position": 2, "name": "單元三 六個實作任務", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/#unit-3"}, {"@type": "ListItem", "position": 3, "name": "任務 C 寫程式輔助作業", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "小羊講堂", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/"}, {"@type": "ListItem", "position": 2, "name": "單元三 六個實作任務", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/#unit-3"}, {"@type": "ListItem", "position": 3, "name": "任務 C 寫程式輔助作業", "item": "https://jls12290824.github.io/xiaoyang-ai-classroom/u05.html"}]}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=1797203694">
+<link rel="stylesheet" href="css/style.css?v=1797427813">
 <link rel="icon" href="img/avatar.png">
 </head>
 <body id="top">
@@ -81,7 +81,7 @@
  </g>
 </svg>
   <nav class="chalk-nav"><a href="index.html">首頁</a><a href="index.html#units">課程單元</a><a href="index.html#about">關於講堂</a></nav>
-  <a class="chalk-title" href="index.html">小羊AI講堂</a>
+  <a class="chalk-title" href="index.html">小羊講堂</a>
   
   <div class="duty"><span>授課老師</span><b>小羊</b></div>
  </div>
@@ -125,6 +125,6 @@
   <p class="note">© 2026 小羊講堂・網站內容、角色圖與影片未經授權請勿轉載</p>
   <img class="xy foot-xy" src="img/character/coffee.png" alt="小羊" loading="lazy">
 </footer>
-<script src="js/app.js?v=1797164494"></script>
+<script src="js/app.js?v=1797427813"></script>
 </body>
 </html>

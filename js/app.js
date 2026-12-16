@@ -1,4 +1,4 @@
-// 小羊AI講堂：跳段落、目前段落標示、複製提示詞、看過紀錄
+// 小羊講堂：跳段落、目前段落標示、複製提示詞、看過紀錄
 // 播放器可以是本機 <video>，或 YouTube（#player[data-yt]），兩者用同一套介面操作。
 (function () {
   const page = document.querySelector(".video-page");
