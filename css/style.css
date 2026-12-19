@@ -483,3 +483,9 @@ html { scroll-behavior: smooth; }
 .dl-box .btn { flex: none; white-space: nowrap; }
 @media (max-width: 700px) { .dl-box { flex-direction: column; align-items: stretch; text-align: left; } .dl-box .btn { text-align: center; } }
 .tools { margin-top: 10px; }
+
+/* 首頁快捷按鈕 */
+.quick { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px; }
+.quick a { padding: 8px 18px; border: 2px solid var(--green-d); border-radius: 30px; background: var(--paper-2);
+  color: var(--green-d); font-weight: 700; text-decoration: none; transition: transform .15s, background .15s; }
+.quick a:hover { background: var(--green-d); color: #fff; transform: translateY(-2px); }
