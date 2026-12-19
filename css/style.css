@@ -462,3 +462,24 @@ html { scroll-behavior: smooth; }
   .site-foot .logo { height: 44px; }
   .site-foot { padding-bottom: 72px; }
 }
+
+/* ---------- AI 實用小工具：終端機畫面、下載區 ---------- */
+.term { margin: 18px 0; border-radius: 8px; overflow: hidden; background: #0c0c0c; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.term-bar { display: flex; align-items: center; gap: 6px; padding: 7px 12px; background: #2b2b2b; color: #ddd; font-size: .85rem; }
+.term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #666; }
+.term-bar span { margin-left: 8px; }
+.term pre { margin: 0; padding: 14px 16px; color: #e6e6e6; font: .92rem/1.55 Consolas, "Cascadia Mono", "Microsoft JhengHei", monospace;
+  white-space: pre-wrap; overflow-wrap: anywhere; }
+.term pre span { display: block; }
+.term .t-yellow { color: #f2d35b; }
+.term .t-green { color: #7ee07e; font-weight: 700; }
+.term .t-gray { color: #999; }
+.term .t-red { color: #ff7b7b; }
+.shot-img.screen { background: #fff; }
+.dl-box { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 18px 0; padding: 16px 20px;
+  background: #fdf6e3; border: 2px dashed var(--green-d, #4f7a4a); border-radius: 10px; }
+.dl-box h4 { margin: 0 0 6px; font-size: 1.15rem; }
+.dl-box p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+.dl-box .btn { flex: none; white-space: nowrap; }
+@media (max-width: 700px) { .dl-box { flex-direction: column; align-items: stretch; text-align: left; } .dl-box .btn { text-align: center; } }
+.tools { margin-top: 10px; }

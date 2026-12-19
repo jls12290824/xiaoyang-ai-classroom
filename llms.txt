@@ -29,3 +29,7 @@
 進階單元：桌機版整合，讓 Claude Code 直接操作你的電腦。
 - [單元五（上）Claude × Claude Code 分工與能力](https://jls12290824.github.io/xiaoyang-ai-classroom/u10.html)：Claude × Claude Code，讓 AI 操作電腦（4:43）
 - [單元五（下）任務 G～K 實作](https://jls12290824.github.io/xiaoyang-ai-classroom/u11.html)：用 Claude Code 管理與操作電腦（4:49）
+
+## AI 實用小工具
+不用會寫程式，也能請 AI 幫你做出實用的小工具。一支影片解決一個生活或工作上的小問題，提示詞和檔案都在這裡。
+- [請 Claude 幫你做：影片下載小工具](https://jls12290824.github.io/xiaoyang-ai-classroom/t01.html)：不用 5 分鐘，自己動手做（4:23）
