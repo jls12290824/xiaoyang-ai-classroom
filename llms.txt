@@ -33,3 +33,4 @@
 ## AI 實用小工具
 不用會寫程式，也能請 AI 幫你做出實用的小工具。一支影片解決一個生活或工作上的小問題，提示詞和檔案都在這裡。
 - [請 Claude 幫你做：影片下載小工具](https://jls12290824.github.io/xiaoyang-ai-classroom/t01.html)：不用 5 分鐘，自己動手做（4:23）
+- [升級你的 AI HTML 簡報：裝 Skill、改 Skill](https://jls12290824.github.io/xiaoyang-ai-classroom/t02.html)：（5:22）
