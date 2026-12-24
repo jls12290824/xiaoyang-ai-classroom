@@ -489,3 +489,6 @@ html { scroll-behavior: smooth; }
 .quick a { padding: 8px 18px; border: 2px solid var(--green-d); border-radius: 30px; background: var(--paper-2);
   color: var(--green-d); font-weight: 700; text-decoration: none; transition: transform .15s, background .15s; }
 .quick a:hover { background: var(--green-d); color: #fff; transform: translateY(-2px); }
+
+/* 標題太長時，「複製」按鈕不要斷成兩行 */
+.prompt-head .copy { flex: none; white-space: nowrap; }
